@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Послелоги в турецком языке — разбор с анимациями | Alterna Türkçe</title>
+<meta name="description" content="Почему «на столе» по-турецки — это «стола верх-его-в». Послелоги, двухаффиксный изафет, падежи и местоимения: механизм, анимации, тренажёры и квиз. Тимур Ахметов, Alterna Türkçe.">
+<meta name="author" content="Тимур Ахметов">
+<meta name="theme-color" content="#FB5B5B">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Послелоги в турецком языке">
+<meta property="og:description" content="«На столе» по-турецки — это «стола верх-его-в». Разбираем механизм, а не список.">
+<meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23FB5B5B'/><text y='72' x='50' font-size='62' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'>ü</text></svg>">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --coral:#FB5B5B;
+  --coral-d:#E64A4A;
+  --coral-soft:#FFECEC;
+  --green:#B4CE7C;
+  --green-d:#9CBB5F;
+  --green-dk:#6E8C34;
+  --green-soft:#F0F5E3;
+  --ink:#16181B;
+  --ink-2:#565C64;
+  --ink-3:#8A9099;
+  --line:#EBEBE6;
+  --card:#FAFAF7;
+  --white:#fff;
+  --r-lg:28px;
+  --r-md:20px;
+  --r-sm:14px;
+  --shadow:0 2px 3px rgba(20,22,26,.03),0 10px 26px rgba(20,22,26,.06);
+  --shadow-lift:0 4px 8px rgba(20,22,26,.05),0 18px 44px rgba(20,22,26,.10);
+  --shadow-green:0 8px 20px rgba(156,187,95,.34);
+  --pad:20px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+body{
+  margin:0;
+  background:var(--coral);
+  color:var(--ink);
+  font-family:'Onest','Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  font-size:16.5px;line-height:1.62;font-weight:400;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;height:auto}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+a{color:inherit}
+table{border-collapse:collapse;width:100%}
+
+/* ============ SHEET / LAYOUT ============ */
+.sheet{
+  max-width:var(--maxw);margin:0 auto;background:var(--white);
+  overflow:hidden;position:relative;
+}
+@media(min-width:1024px){
+  body{padding:0 0 0}
+  .sheet{border-radius:0}
+}
+.wrap{padding:0 var(--pad);max-width:820px;margin:0 auto}
+.wrap-wide{padding:0 var(--pad);max-width:1060px;margin:0 auto}
+section{position:relative}
+.sec{padding:60px 0}
+@media(min-width:768px){:root{--pad:36px} .sec{padding:88px 0}}
+
+/* ============ TYPE ============ */
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.028em;line-height:1.0;text-transform:lowercase}
+h1{font-size:clamp(40px,11.5vw,84px);font-weight:800;line-height:.94}
+h2{font-size:clamp(30px,8.4vw,54px);line-height:.98}
+h3{font-size:clamp(21px,5.2vw,30px);line-height:1.08;letter-spacing:-.02em}
+h4{font-size:17px;line-height:1.25;letter-spacing:-.01em;text-transform:none;font-weight:700}
+p{margin:0 0 15px}
+.lead{font-size:clamp(16.5px,4.2vw,20px);color:var(--ink-2);line-height:1.56;font-weight:400}
+.tag{
+  display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:16px;
+}
+.tag.on-coral{color:rgba(255,255,255,.72)}
+.tag.on-green{color:rgba(255,255,255,.85)}
+.tr{font-family:'Manrope','Onest',sans-serif;font-weight:700;color:var(--green-dk)}
+.muted{color:var(--ink-2)}
+.tiny{font-size:13px;line-height:1.5;color:var(--ink-3)}
+mark{background:linear-gradient(transparent 58%,#FFE9A8 58%);color:inherit;padding:0 1px}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--green);color:#fff;font-weight:700;font-size:15.5px;
+  letter-spacing:.01em;padding:17px 30px;border-radius:var(--r-sm);
+  box-shadow:var(--shadow-green);transition:transform .18s cubic-bezier(.2,.8,.3,1),box-shadow .18s,background .18s;
+  text-decoration:none;text-align:center;line-height:1.2;
+}
+.btn:hover{background:var(--green-d);transform:translateY(-2px);box-shadow:0 12px 28px rgba(156,187,95,.44)}
+.btn:active{transform:translateY(0) scale(.985)}
+.btn.wide{width:100%}
+.btn.white{background:#fff;color:var(--green-dk);box-shadow:0 8px 22px rgba(0,0,0,.10)}
+.btn.white:hover{background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.16)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--card);border-color:#dcdcd6}
+
+/* ============ PROGRESS BAR ============ */
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--coral);width:0;z-index:99;transition:width .1s linear}
+
+/* ============ HERO ============ */
+.hero{background:var(--coral);color:#fff;padding:56px 0 0;position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(-38deg,rgba(255,255,255,.045) 0 2px,transparent 2px 26px);
+}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:20px}
+.hero h1 em{font-style:normal;display:inline-block;position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.11em;
+  background:rgba(255,255,255,.42);border-radius:3px;transform:scaleX(0);transform-origin:left;
+  animation:ul 1s .5s cubic-bezier(.2,.8,.3,1) forwards;
+}
+@keyframes ul{to{transform:scaleX(1)}}
+.hero .lead{color:rgba(255,255,255,.9);max-width:38ch;margin-bottom:28px}
+.hero-cta{display:flex;flex-direction:column;gap:12px;margin-bottom:34px}
+@media(min-width:520px){.hero-cta{flex-direction:row;align-items:center}}
+.byline{display:flex;align-items:center;gap:11px;padding-bottom:44px}
+.ava{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-weight:800;font-size:15px;flex:none;border:1.5px solid rgba(255,255,255,.4)}
+.byline b{font-size:14px;font-weight:700;display:block;line-height:1.3}
+.byline span{font-size:12.5px;color:rgba(255,255,255,.72);line-height:1.3}
+
+/* hero morph strip */
+.morph{background:#fff;border-radius:var(--r-lg) var(--r-lg) 0 0;padding:26px 0 30px;position:relative;z-index:3}
+.morph-in{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 16px}
+.chip{
+  display:inline-flex;align-items:center;padding:9px 15px;border-radius:11px;
+  font-weight:700;font-size:clamp(15px,4.4vw,21px);letter-spacing:-.01em;
+  background:var(--card);border:1.5px solid var(--line);
+  opacity:0;transform:translateY(10px) scale(.94);
+  animation:pop .5s cubic-bezier(.2,.9,.3,1) forwards;
+}
+.chip.root{background:#EFF3FF;border-color:#DCE5FF;color:#2B4BB0}
+.chip.aff{background:var(--coral-soft);border-color:#FFD8D8;color:var(--coral-d)}
+.chip.eq{background:none;border:0;color:var(--ink-3);font-weight:600}
+.chip.res{background:var(--green-soft);border-color:#DCE8C0;color:var(--green-dk)}
+@keyframes pop{to{opacity:1;transform:none}}
+
+/* ============ CARDS ============ */
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-md);
+  padding:22px;box-shadow:var(--shadow);
+}
+.card.flat{box-shadow:none;background:var(--card)}
+.grid{display:grid;gap:14px}
+@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ GREEN / CORAL BLOCKS ============ */
+.block-green,.block-coral{
+  border-radius:var(--r-lg);padding:34px 24px;color:#fff;position:relative;overflow:hidden;
+}
+.block-green{background:var(--green)}
+.block-coral{background:var(--coral)}
+.block-green::before,.block-coral::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(-38deg,rgba(255,255,255,.08) 0 3px,transparent 3px 30px);
+}
+.block-green>*,.block-coral>*{position:relative;z-index:1}
+.block-green h2,.block-coral h2,.block-green h3,.block-coral h3{color:#fff}
+@media(min-width:768px){.block-green,.block-coral{padding:48px 44px}}
+/* белая карточка внутри цветного блока — сбрасываем наследуемый белый текст */
+.inner-card{background:#fff;border-radius:20px;padding:20px;color:var(--ink);margin-top:12px}
+.inner-card .tiny{color:var(--ink-3)}
+
+/* ============ STORY ============ */
+.story{max-width:640px;margin:0 auto}
+.story p{font-size:clamp(17px,4.5vw,20.5px);line-height:1.52;margin:0 0 18px;letter-spacing:-.012em}
+.story p.punch{font-weight:700;font-size:clamp(19px,5vw,25px);line-height:1.22;margin:26px 0}
+.story .sep{width:36px;height:3px;background:var(--coral);border-radius:2px;margin:30px 0}
+
+/* ============ FLIP RU/TR ============ */
+.flip{display:grid;gap:12px}
+.flip-row{
+  display:flex;align-items:center;gap:10px;padding:18px;border-radius:var(--r-sm);
+  background:var(--card);border:1px solid var(--line);flex-wrap:wrap;
+}
+.flip-row .lbl{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);width:100%;margin-bottom:2px}
+.w{padding:8px 14px;border-radius:10px;font-weight:700;font-size:clamp(16px,4.6vw,22px);background:#fff;border:1.5px solid var(--line)}
+.w.helper{background:var(--coral-soft);border-color:#FFD8D8;color:var(--coral-d)}
+.w.helper.after{background:var(--green-soft);border-color:#DCE8C0;color:var(--green-dk)}
+.arw{color:var(--ink-3);font-weight:700}
+
+/* ============ CONSTRUCTOR ============ */
+.cons{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 18px;overflow:hidden}
+@media(min-width:768px){.cons{padding:34px}}
+.cons-stage{min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:8px 0 4px}
+.cons-word{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;align-items:center}
+.mo{
+  padding:10px 13px;border-radius:11px;font-weight:800;font-size:clamp(18px,5.6vw,30px);
+  letter-spacing:-.02em;background:#fff;border:1.5px solid var(--line);
+  animation:mo-in .42s cubic-bezier(.2,.9,.3,1) both;
+}
+.mo.r{background:#EFF3FF;border-color:#D6E1FF;color:#2B4BB0}
+.mo.g{background:var(--coral-soft);border-color:#FFD3D3;color:var(--coral-d)}
+.mo.p{background:#F6EDFF;border-color:#E6D6FA;color:#7038B8}
+.mo.l{background:var(--green-soft);border-color:#DAE7BC;color:var(--green-dk)}
+.mo.plus{background:none;border:0;color:var(--ink-3);font-weight:600;padding:0 2px}
+@keyframes mo-in{from{opacity:0;transform:translateY(12px) scale(.86)}to{opacity:1;transform:none}}
+.cons-gloss{font-size:14px;color:var(--ink-2);font-weight:500;letter-spacing:-.005em}
+.cons-gloss b{color:var(--ink);font-weight:700}
+.cons-note{
+  font-size:14.5px;color:var(--ink-2);line-height:1.5;max-width:44ch;margin:0 auto;
+  animation:mo-in .5s .1s cubic-bezier(.2,.9,.3,1) both;
+}
+.cons-bar{display:flex;align-items:center;gap:10px;margin-top:20px;justify-content:center;flex-wrap:wrap}
+.dot{width:7px;height:7px;border-radius:50%;background:#DCDCD6;transition:all .3s}
+.dot.on{background:var(--coral);width:22px;border-radius:4px}
+.nav-b{
+  width:44px;height:44px;border-radius:12px;background:#fff;border:1.5px solid var(--line);
+  display:grid;place-items:center;font-size:18px;font-weight:700;color:var(--ink);transition:.16s;flex:none;
+}
+.nav-b:hover{background:var(--card);border-color:#dcdcd6}
+.nav-b:disabled{opacity:.34;cursor:default}
+.dots{display:flex;gap:6px;align-items:center}
+
+/* ============ ROOM MAP ============ */
+.room{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;overflow:hidden}
+@media(min-width:768px){.room{padding:28px}}
+.room svg{width:100%;height:auto;display:block;border-radius:var(--r-md);background:linear-gradient(180deg,#fff 0%,#F4F6EE 100%)}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+.pill{
+  padding:9px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--line);
+  font-size:13.5px;font-weight:700;transition:.16s;white-space:nowrap;
+}
+.pill:hover{border-color:#d5d5cd;background:#fff}
+.pill.on{background:var(--green);border-color:var(--green);color:#fff;box-shadow:var(--shadow-green)}
+.room-out{
+  margin-top:16px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);
+}
+.room-out .tr-big{font-size:clamp(20px,5.6vw,28px);font-weight:800;letter-spacing:-.02em;color:var(--green-dk);margin-bottom:4px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.room-out .ru{font-size:16px;font-weight:600;margin-bottom:8px}
+.room-out .gl{font-size:13.5px;color:var(--ink-3);font-style:italic}
+.spk{
+  width:34px;height:34px;border-radius:10px;background:var(--green-soft);border:1.5px solid #DCE8C0;
+  display:grid;place-items:center;flex:none;transition:.16s;
+}
+.spk:hover{background:#E6EFD2}
+.spk.play{animation:pulse .6s ease}
+@keyframes pulse{50%{transform:scale(1.14)}}
+
+/* ============ TABLE ============ */
+.tbl-wrap{border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:#fff}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table th{
+  text-align:left;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ink-3);padding:14px 16px;background:var(--card);border-bottom:1px solid var(--line);white-space:nowrap;
+}
+table td{padding:13px 16px;border-bottom:1px solid #F3F3EF;font-size:15.5px;vertical-align:top}
+table tr:last-child td{border-bottom:0}
+table td:first-child{font-weight:700;color:var(--green-dk);font-family:'Manrope','Onest',sans-serif}
+table td:first-child{white-space:normal}
+.roots td:first-child{white-space:nowrap}
+.sub{display:block;font-style:normal;font-size:13px;line-height:1.45;color:var(--ink-3);font-weight:500;margin-top:3px}
+td .sub b{color:var(--coral-d);font-weight:800}
+.roots tr.hid{display:none}
+.roots.open tr.hid{display:table-row;animation:mo-in .3s both}
+.showall{
+  width:100%;padding:16px;background:var(--card);border-top:1px solid var(--line);
+  font-weight:700;font-size:14px;color:var(--ink-2);display:flex;align-items:center;justify-content:center;gap:8px;transition:.16s;
+}
+.showall:hover{background:#F3F3EF;color:var(--ink)}
+.showall .ch{transition:transform .25s}
+.roots-box.open .showall .ch{transform:rotate(180deg)}
+
+/* ============ HARMONY PICKER ============ */
+.harm{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.harm .pill{background:#fff}
+.harm .pill.on{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 8px 18px rgba(22,24,27,.22)}
+.harm-out{padding:20px;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm)}
+.harm-out .tiny{text-align:left}
+.harm-out .stack{display:flex;gap:5px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.vowel{color:var(--coral);position:relative}
+.vowel::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2.5px;background:var(--coral);border-radius:2px}
+
+/* ============ CASE TABS ============ */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  padding:11px 17px;border-radius:12px;background:#fff;border:1.5px solid var(--line);
+  font-weight:700;font-size:14px;white-space:nowrap;transition:.16s;flex:none;
+}
+.tab.on{background:var(--coral);border-color:var(--coral);color:#fff;box-shadow:0 8px 20px rgba(251,91,91,.3)}
+.case-panel{display:none}
+.case-panel.on{display:block;animation:mo-in .35s both}
+.ex{padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:10px}
+.ex .t{font-weight:800;font-size:17px;color:var(--green-dk);letter-spacing:-.015em;margin-bottom:3px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.ex .r{font-size:14.5px;color:var(--ink-2)}
+.dir{display:flex;align-items:center;justify-content:center;gap:0;padding:18px 0 6px}
+.dir-house{width:52px;height:52px;border-radius:14px;background:var(--green-soft);border:2px solid var(--green);display:grid;place-items:center;font-size:22px;flex:none}
+.dir-arw{height:2.5px;background:var(--coral);flex:1;max-width:110px;position:relative;border-radius:2px}
+.dir-arw::after{content:"";position:absolute;right:-1px;top:-4px;border-left:9px solid var(--coral);border-top:5.5px solid transparent;border-bottom:5.5px solid transparent}
+.dir-arw.rev::after{right:auto;left:-1px;border-left:0;border-right:9px solid var(--coral)}
+.dir-arw.none{background:#DCDCD6}
+.dir-arw.none::after{display:none}
+.dir-dot{width:13px;height:13px;border-radius:50%;background:var(--coral);flex:none}
+
+/* ============ PRONOUN SWITCH ============ */
+.switch{display:inline-flex;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:4px;gap:3px;margin-bottom:16px}
+.switch button{padding:9px 16px;border-radius:9px;font-size:13.5px;font-weight:700;color:var(--ink-3);transition:.16s}
+.switch button.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.pron td:first-child{font-size:16px}
+.pron .short{display:none}
+.pron.mode-short .full{display:none}
+.pron.mode-short .short{display:inline}
+
+/* ============ QUIZ ============ */
+.quiz{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 20px;box-shadow:var(--shadow)}
+@media(min-width:768px){.quiz{padding:34px}}
+.q-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.q-count{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3)}
+.q-dots{display:flex;gap:5px}
+.q-dots i{width:7px;height:7px;border-radius:50%;background:#E4E4DE;display:block;transition:.25s}
+.q-dots i.on{background:var(--coral)}
+.q-dots i.ok{background:var(--green)}
+.q-text{font-size:clamp(18px,4.8vw,23px);font-weight:700;line-height:1.28;letter-spacing:-.015em;margin-bottom:18px}
+.opt{
+  display:block;width:100%;text-align:left;padding:16px 18px;border-radius:var(--r-sm);
+  background:var(--card);border:1.5px solid var(--line);margin-bottom:9px;
+  font-size:15.5px;font-weight:600;transition:.15s;line-height:1.35;
+}
+.opt:hover:not(.done){border-color:#cfcfc7;background:#F3F3EF}
+.opt.ok{background:var(--green-soft);border-color:var(--green);color:var(--green-dk)}
+.opt.no{background:var(--coral-soft);border-color:var(--coral);color:var(--coral-d)}
+.opt.done{cursor:default}
+.q-fb{
+  margin-top:14px;padding:15px 17px;border-radius:var(--r-sm);font-size:14.5px;line-height:1.5;
+  background:var(--card);border:1px solid var(--line);display:none;
+}
+.q-fb.show{display:block;animation:mo-in .3s both}
+.q-fb b{color:var(--ink)}
+.q-res{text-align:center;padding:14px 0}
+.q-res .big{font-size:clamp(40px,12vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;margin-bottom:8px}
+
+/* ============ FLASHCARDS ============ */
+.fc-wrap{display:grid;gap:12px}
+@media(min-width:640px){.fc-wrap{grid-template-columns:1fr 1fr 1fr}}
+.fc{perspective:900px;height:112px}
+.fc-in{position:relative;width:100%;height:100%;transition:transform .55s cubic-bezier(.3,.9,.3,1);transform-style:preserve-3d;cursor:pointer}
+.fc.flip .fc-in{transform:rotateY(180deg)}
+.fc-f,.fc-b{
+  position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  border-radius:var(--r-md);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:14px;text-align:center;gap:4px;
+}
+.fc-f{background:#fff;border:1.5px solid var(--line);box-shadow:var(--shadow)}
+.fc-f b{font-size:22px;font-weight:800;color:var(--green-dk);letter-spacing:-.02em}
+.fc-f span{font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)}
+.fc-b{background:var(--green);color:#fff;transform:rotateY(180deg);border:1.5px solid var(--green-d)}
+.fc-b b{font-size:19px;font-weight:800;letter-spacing:-.015em}
+.fc-b span{font-size:13px;opacity:.85}
+
+/* ============ CHEAT ============ */
+.cheat-list{display:grid;gap:12px;counter-reset:c}
+.cheat-item{
+  display:flex;gap:14px;align-items:flex-start;padding:18px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);border-radius:var(--r-sm);
+}
+.cheat-item i{
+  counter-increment:c;flex:none;width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.9);
+  color:var(--coral-d);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;
+}
+.cheat-item i::before{content:counter(c)}
+.cheat-item p{margin:0;font-size:15.5px;line-height:1.45;color:#fff}
+.cheat-item p b{font-weight:800}
+
+/* ============ PLATFORM ============ */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(255,255,255,.28);border-radius:var(--r-md);overflow:hidden;margin:26px 0}
+@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--green);padding:20px 16px;text-align:center}
+.stat b{display:block;font-size:clamp(26px,7vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1;color:#fff}
+.stat span{font-size:12px;color:rgba(255,255,255,.88);line-height:1.3;display:block;margin-top:6px}
+.feat{display:grid;gap:12px}
+@media(min-width:700px){.feat{grid-template-columns:1fr 1fr}}
+.feat-c{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:20px;box-shadow:var(--shadow);transition:.2s}
+.feat-c:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}
+.feat-c .n{
+  width:34px;height:34px;border-radius:11px;background:var(--green-soft);color:var(--green-dk);
+  display:grid;place-items:center;font-weight:800;font-size:15px;margin-bottom:12px;
+}
+.feat-c h4{margin-bottom:5px}
+.feat-c p{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.45}
+.shots{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;padding:4px 0 14px;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none}
+.shots::-webkit-scrollbar{display:none}
+.shot{flex:none;width:280px;scroll-snap-align:start;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+@media(min-width:768px){.shot{width:400px}}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.phone{border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.phone img{width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top center}
+.phone .cap{padding:11px 13px;font-size:12.5px;font-weight:700;color:var(--ink-2);border-top:1px solid var(--line);line-height:1.35}
+.shot .cap{padding:12px 15px;font-size:13px;font-weight:700;color:var(--ink-2);border-top:1px solid var(--line)}
+.price{
+  background:#fff;border:2px solid var(--green);border-radius:var(--r-lg);padding:28px 22px;text-align:center;
+  box-shadow:0 12px 36px rgba(156,187,95,.2);
+}
+@media(min-width:768px){.price{padding:40px}}
+.price .amt{font-size:clamp(48px,15vw,76px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.price .sub{font-size:14.5px;color:var(--ink-2);margin:8px 0 22px;font-weight:500}
+.price .note{font-size:12.5px;color:var(--ink-3);margin-top:14px}
+.swipe-hint{font-size:12px;color:var(--ink-3);display:flex;align-items:center;gap:6px;margin-bottom:10px}
+
+/* ============ FOOTER ============ */
+footer{background:var(--ink);color:rgba(255,255,255,.62);padding:44px 0 40px;font-size:14px}
+footer b{color:#fff;font-weight:700}
+footer a{color:var(--green);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* ============ REVEAL ============ */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.3,1),transform .7s cubic-bezier(.2,.8,.3,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.07s}.rv.d2{transition-delay:.14s}.rv.d3{transition-delay:.21s}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="sheet">
+
+<!-- ======================= HERO ======================= -->
+<header class="hero">
+  <div class="wrap">
+    <div class="tag on-coral">[ Alterna Türkçe · грамматика · A2–B1 ]</div>
+    <h1>послелоги<br>в турецком<br><em>языке</em></h1>
+    <p class="lead">«На столе» по-турецки — это «стола&nbsp;верх-его-в». Три хвоста вместо одного предлога. Разбираемся, откуда они берутся, — и дальше вы соберёте любую фразу сами.</p>
+    <div class="hero-cta">
+      <a href="#fokus" class="btn white">Разобраться за 10 минут</a>
+      <a href="#platforma" class="btn" style="background:rgba(255,255,255,.18);box-shadow:none;color:#fff">Платформа A0→C1</a>
+    </div>
+    <div class="byline">
+      <div class="ava">Т</div>
+      <div>
+        <b>Тимур Ахметов</b>
+        <span>Alterna Türkçe · авторские разборы</span>
+      </div>
+    </div>
+  </div>
+  <div class="morph">
+    <div class="morph-in" id="heroMorph"></div>
+  </div>
+</header>
+
+<!-- ======================= ИСТОРИЯ ======================= -->
+<section class="sec" style="padding-top:34px">
+  <div class="wrap">
+    <div class="story rv">
+      <p>У меня была квартира в Стамбуле. В квартире был холодильник. На холодильнике лежали ключи.</p>
+      <p>Ключи были не мои. Ключи были соседа.</p>
+      <p>Я спустился к соседу. Сосед Мехмет. Говорю, Мехмет, ключи. Говорю, buzdolabı. Показываю рукой сверху вниз.</p>
+      <p>Мехмет говорит, buzdolabının üstünde. Говорю, чего. Он говорит, buzdolabının üstünde. Говорю, а почему так длинно.</p>
+      <p>Мехмет пожал плечами. Мехмет не знал, что такое послелог. Мехмет просто говорил по-турецки сорок лет.</p>
+      <div class="sep"></div>
+      <p>Я тогда выучил эту фразу целиком. Как заклинание. Не понимая ни одного хвоста.</p>
+      <p>Через месяц мне надо было сказать «под кроватью». Заклинание не помогло.</p>
+      <p class="punch">Потому что я выучил фразу, а не механизм.</p>
+      <p>Механизм я разобрал позже. Он оказался один. Один на все двадцать два послелога.</p>
+      <p>Сейчас покажу.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= В ЧЁМ ФОКУС ======================= -->
+<section class="sec" id="fokus" style="padding-top:8px">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ шаг 1 · переворот ]</div>
+      <h2>сначала переверните<br>слово</h2>
+      <p class="lead" style="margin-top:18px">В русском слово-помощник стоит <b style="color:var(--ink)">перед</b> существительным. В турецком — <b style="color:var(--ink)">после</b>. Отсюда и название: не предлог, а послелог.</p>
+    </div>
+
+    <div class="flip rv d1" style="margin-top:24px">
+      <div class="flip-row">
+        <span class="lbl">Русский · помощник впереди</span>
+        <span class="w helper">на</span>
+        <span class="w">столе</span>
+      </div>
+      <div class="flip-row">
+        <span class="lbl">Турецкий · помощник сзади</span>
+        <span class="w">masa</span>
+        <span class="w helper after">üstünde</span>
+      </div>
+    </div>
+
+    <div class="card flat rv d2" style="margin-top:20px">
+      <p style="margin:0;font-size:15.5px;line-height:1.55">Это половина ответа. Вторая половина — почему <span class="tr">üstünde</span>, а не просто <span class="tr">üst</span>. И откуда в <span class="tr">masanın</span> взялся хвост.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= КОНСТРУКТОР ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ шаг 2 · конструктор ]</div>
+      <h2>послелог —<br>это существительное</h2>
+      <p class="lead" style="margin-top:18px"><span class="tr">üst</span> — это не «на». Это <b style="color:var(--ink)">«верх»</b>, обычное существительное, как «крышка» или «спина». Поэтому фраза строится не как предлог, а как <b style="color:var(--ink)">притяжательная связка</b>: «стола верх-его-в».</p>
+    </div>
+
+    <div class="cons rv d1" style="margin-top:24px">
+      <div class="cons-stage">
+        <div class="cons-word" id="consWord"></div>
+        <div class="cons-gloss" id="consGloss"></div>
+      </div>
+      <div class="cons-note" id="consNote"></div>
+      <div class="cons-bar">
+        <button class="nav-b" id="consPrev" aria-label="Назад">←</button>
+        <div class="dots" id="consDots"></div>
+        <button class="nav-b" id="consNext" aria-label="Вперёд">→</button>
+      </div>
+    </div>
+
+    <div class="card flat rv d2" style="margin-top:18px">
+      <h4 style="margin-bottom:8px">Почему в <span class="tr">üstünde</span> вылезает лишняя «n»</h4>
+      <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.55">После притяжательного аффикса 3-го лица перед падежным окончанием всегда встаёт буфер <b style="color:var(--ink)">-n-</b>. <span class="tr">üstü</span> + <span class="tr">-de</span> → <span class="tr">üstü<b style="color:var(--coral-d)">n</b>de</span>. То же в <span class="tr">içinde</span>, <span class="tr">altında</span>, <span class="tr">yanında</span>. Запомните один раз — и вопрос закрыт.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= КАРТА КОМНАТЫ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ шаг 3 · где что лежит ]</div>
+      <h2>потрогайте руками</h2>
+      <p class="lead" style="margin-top:18px">Нажимайте на послелог — мяч переедет. Внизу увидите фразу, перевод и дословную разборку.</p>
+    </div>
+
+    <div class="room rv d1" style="margin-top:24px">
+      <svg viewBox="0 0 400 264" role="img" aria-label="Комната со столом и коробкой">
+        <!-- пол -->
+        <rect x="0" y="212" width="400" height="52" fill="#E9EEDC"/>
+        <line x1="0" y1="212" x2="400" y2="212" stroke="#D2DCBB" stroke-width="2"/>
+        <!-- задняя стена акцент -->
+        <rect x="24" y="42" width="86" height="62" rx="8" fill="#F3F4EE" stroke="#E3E5DA" stroke-width="2"/>
+        <line x1="67" y1="42" x2="67" y2="104" stroke="#E3E5DA" stroke-width="2"/>
+        <!-- стол -->
+        <rect x="104" y="140" width="176" height="13" rx="5" fill="#C8A57D"/>
+        <rect x="116" y="153" width="12" height="59" rx="4" fill="#B08F68"/>
+        <rect x="256" y="153" width="12" height="59" rx="4" fill="#B08F68"/>
+        <!-- коробка -->
+        <rect x="306" y="166" width="66" height="46" rx="6" fill="#EBD9BE" stroke="#D8C2A0" stroke-width="2"/>
+        <line x1="306" y1="180" x2="372" y2="180" stroke="#D8C2A0" stroke-width="2"/>
+        <text x="339" y="203" font-size="11" font-weight="700" text-anchor="middle" fill="#A98F68" font-family="Manrope,sans-serif">kutu</text>
+        <text x="138" y="133" font-size="11" font-weight="700" text-anchor="middle" fill="#9A7C55" font-family="Manrope,sans-serif">masa</text>
+        <!-- мяч -->
+        <g id="ball" style="transition:transform .55s cubic-bezier(.3,1.3,.4,1)">
+          <circle r="15" fill="#FB5B5B"/>
+          <circle r="15" fill="none" stroke="#E64A4A" stroke-width="2"/>
+          <path d="M-9 -5 q9 6 18 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".85"/>
+        </g>
+      </svg>
+
+      <div class="pills" id="roomPills"></div>
+
+      <div class="room-out">
+        <div class="tr-big"><span id="roomTr">masanın üstünde</span><button class="spk" id="roomSpk" aria-label="Прослушать">🔊</button></div>
+        <div class="ru" id="roomRu">на столе</div>
+        <div class="gl" id="roomGl">дословно: «стола верх-его-в»</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= КОРНИ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ словарь ]</div>
+      <h2>двадцать два корня</h2>
+      <p class="lead" style="margin-top:18px">Все они работают по одной схеме из конструктора. Выучите корни — получите все послелоги разом.</p>
+    </div>
+
+    <div class="tbl-wrap roots-box rv d1" id="rootsBox" style="margin-top:24px">
+      <div class="tbl-scroll">
+        <table class="roots" id="rootsTable">
+          <thead><tr><th>Корень</th><th>Значение и пример</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button class="showall" id="showAll"><span id="showAllTxt">Показать всё</span> <span class="ch">▾</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ИЗАФЕТ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap-wide">
+    <div class="block-green rv">
+      <div class="tag on-green">[ фундамент ]</div>
+      <h2 style="margin-bottom:18px">двухаффиксный<br>изафет</h2>
+      <p style="font-size:clamp(16px,4.2vw,19px);line-height:1.55;color:rgba(255,255,255,.94);max-width:46ch;margin-bottom:8px">
+        Изафет — связка двух существительных, где одно определяет другое. Первое получает <b>родительный</b> аффикс, второе — <b>притяжательный</b>. Именно эта конструкция лежит под каждым послелогом.
+      </p>
+
+      <div class="inner-card" style="margin-top:24px">
+        <div class="tag" style="margin-bottom:12px">[ шаг а · родительный на первом слове ]</div>
+        <p style="font-size:14.5px;color:var(--ink-2);margin-bottom:14px;line-height:1.5">Аффикс выбирается по последней гласной. Нажмите на слово:</p>
+        <div class="harm" id="harmPills"></div>
+        <div class="harm-out">
+          <div class="stack" id="harmStack"></div>
+          <div class="tiny" id="harmNote"></div>
+        </div>
+      </div>
+
+      <div class="inner-card">
+        <div class="tag" style="margin-bottom:12px">[ шаг б · притяжательный на втором ]</div>
+        <div class="tbl-scroll">
+          <table>
+            <thead><tr><th>Турецкий</th><th>Русский</th></tr></thead>
+            <tbody>
+              <tr><td>Kedinin oyuncağı<i class="sub">kedi<b>nin</b> + oyuncağ<b>ı</b></i></td><td>Игрушка кошки</td></tr>
+              <tr><td>Arabanın anahtarı<i class="sub">araba<b>nın</b> + anahtar<b>ı</b></i></td><td>Ключ от машины</td></tr>
+              <tr><td>Evin kapısı<i class="sub">ev<b>in</b> + kapı<b>sı</b></i></td><td>Дверь дома</td></tr>
+              <tr><td>Masanın üstü<i class="sub">masa<b>nın</b> + üst<b>ü</b></i></td><td>Верх стола</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tiny" style="margin:14px 0 0">После гласной притяжательный берёт прокладку <b>-s-</b>: kapı → kapı<b>sı</b>, karşı → karşı<b>sı</b>, orta → orta<b>sı</b>.</p>
+      </div>
+
+      <p style="margin:24px 0 0;font-size:16px;color:#fff;font-weight:700">Последняя строка таблицы — уже наш послелог. Изафет и послелог — это одно и то же.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ПАДЕЖИ ======================= -->
+<section class="sec">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ шаг 4 · направление ]</div>
+      <h2>где, куда, откуда</h2>
+      <p class="lead" style="margin-top:18px">Корень и притяжательный не меняются. Меняется только последний хвост — падежный. Переключайте:</p>
+    </div>
+
+    <div class="rv d1" style="margin-top:24px">
+      <div class="tabs" id="caseTabs"></div>
+      <div class="dir" id="caseDir"></div>
+      <div id="casePanels"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= МЕСТОИМЕНИЯ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ шаг 5 · с местоимениями ]</div>
+      <h2>рядом со мной,<br>перед тобой</h2>
+      <p class="lead" style="margin-top:18px">С местоимениями схема та же: местоимение в родительном + послелог с притяжательным по лицу. В разговоре первую половину почти всегда выбрасывают.</p>
+    </div>
+
+    <div class="rv d1" style="margin-top:24px">
+      <div class="switch" id="pronSwitch">
+        <button class="on" data-mode="full">Полная форма</button>
+        <button data-mode="short">Как говорят</button>
+      </div>
+      <div class="tbl-wrap">
+        <div class="tbl-scroll">
+          <table class="pron" id="pronTable">
+            <thead><tr><th>Турецкий</th><th>Русский</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="tiny" style="margin-top:12px">Притяжательный аффикс на послелоге меняется по лицу: yan<b>ım</b>da, yan<b>ın</b>da, yan<b>ı</b>nda, yan<b>ımız</b>da, yan<b>ınız</b>da, yan<b>ların</b>da.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= КВИЗ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ проверьте себя ]</div>
+      <h2>пять вопросов</h2>
+    </div>
+    <div class="quiz rv d1" id="quiz" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ======================= ФЛЕШКАРТЫ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ угадайте значение ]</div>
+      <h2>шесть карточек</h2>
+      <p class="lead" style="margin-top:18px">Нажмите, чтобы перевернуть.</p>
+    </div>
+    <div class="fc-wrap rv d1" id="cards" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ======================= ШПАРГАЛКА ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap-wide">
+    <div class="block-coral rv">
+      <div class="tag on-coral">[ шпаргалка ]</div>
+      <h2 style="margin-bottom:22px">всё правило<br>в четырёх строках</h2>
+      <div class="cheat-list">
+        <div class="cheat-item"><i></i><p>Помощник стоит <b>после</b> слова, а не перед ним.</p></div>
+        <div class="cheat-item"><i></i><p>Послелог — это <b>существительное места</b>: üst «верх», iç «нутро», yan «бок».</p></div>
+        <div class="cheat-item"><i></i><p>Схема всегда одна: <b>слово + родительный</b> → <b>послелог + притяжательный</b> → <b>падеж</b>.</p></div>
+        <div class="cheat-item"><i></i><p>Между притяжательным и падежом всегда встаёт буфер <b>-n-</b>: üstü<b>n</b>de, içi<b>n</b>de, altı<b>n</b>da.</p></div>
+      </div>
+      <p style="margin:24px 0 0;font-size:16.5px;color:#fff;font-weight:700">Двадцать два корня × одна схема = все послелоги турецкого.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ПЛАТФОРМА ======================= -->
+<section class="sec" id="platforma" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="tag">[ Alterna Timur · A0 → C1 ]</div>
+      <h2>всё уже собрано.<br>искать не надо</h2>
+    </div>
+
+    <div class="story rv d1" style="margin:26px 0 0;max-width:none">
+      <p>У меня была папка. Папка называлась «Türkçe».</p>
+      <p>В папке лежали скриншоты, пдфки, чей-то конспект и три файла с названием Untitled. Ещё сорок вкладок в браузере, которые я не закрывал полгода. Потому что там было что-то важное. Что именно — я не помнил.</p>
+      <p>Когда мне надо было вспомнить, чем -di отличается от -mış, я лез в папку. В папке этого не было.</p>
+      <p>Я гуглил. Гугл выдавал сайт, который я уже читал в прошлом месяце.</p>
+      <p>Через год я говорил по-турецки. И понимал, что половину этого года потратил не на язык. А на поиск.</p>
+      <p class="punch">Говорю себе, надо было сложить всё в одно место.</p>
+      <p>Сложил. Через два года.</p>
+    </div>
+  </div>
+
+  <div class="wrap-wide" style="margin-top:34px">
+    <div class="stats rv">
+      <div class="stat"><b>1716</b><span>материалов по уровням</span></div>
+      <div class="stat"><b>128</b><span>гайдов по грамматике</span></div>
+      <div class="stat"><b>131</b><span>блок лексики</span></div>
+      <div class="stat"><b>109</b><span>интерактивных ресурсов</span></div>
+    </div>
+  </div>
+
+  <div class="wrap-wide">
+    <div class="feat rv d1">
+      <div class="feat-c"><div class="n">1</div><h4>128 гайдов по грамматике</h4><p>Разбираю так же, как эту страницу. Без «откройте страницу 42».</p></div>
+      <div class="feat-c"><div class="n">2</div><h4>131 блок лексики по темам</h4><p>Не список слов, а то, что реально говорят. Больница, банк, ремонт, работа.</p></div>
+      <div class="feat-c"><div class="n">3</div><h4>109 интерактивных ресурсов</h4><p>Слова, тексты, диалоги, аудирование, игры на запоминание.</p></div>
+      <div class="feat-c"><div class="n">4</div><h4>32 блока по экзаменам</h4><p>A1, A2, B1, B2, C1 — по каждому отдельно, со своими заданиями.</p></div>
+      <div class="feat-c"><div class="n">5</div><h4>36 гайдов по работе</h4><p>Для тех, кто ищет работу в Турции или уже пашет.</p></div>
+      <div class="feat-c"><div class="n">6</div><h4>1716 материалов по уровням</h4><p>Фильмы, книги, мультики, подкасты, приложения, ютуб. Открываешь свой уровень и берёшь.</p></div>
+    </div>
+  </div>
+
+  <div class="wrap-wide" style="margin-top:34px">
+    <div class="rv">
+      <div class="swipe-hint">→ листайте, чтобы посмотреть платформу</div>
+    </div>
+    <div class="shots rv d1">
+      <div class="shot"><img src="assets/platform/p1-a0a2.jpg" alt="Раздел A0–A1–A2 на платформе Alterna" loading="lazy"><div class="cap">A0–A1–A2 · главная уровня</div></div>
+      <div class="shot"><img src="assets/platform/p5-progress.jpg" alt="Таблица прогресса по темам грамматики" loading="lazy"><div class="cap">Прогресс по темам грамматики</div></div>
+      <div class="shot"><img src="assets/platform/p3-leksika.jpg" alt="Разделы лексики по темам" loading="lazy"><div class="cap">Лексика по жизненным темам</div></div>
+      <div class="shot"><img src="assets/platform/p6-frazy.jpg" alt="Таблица фраз с транскрипцией" loading="lazy"><div class="cap">Фразы с транскрипцией</div></div>
+      <div class="shot"><img src="assets/platform/p2-b1c1.jpg" alt="Раздел B1–B2–C1 на платформе" loading="lazy"><div class="cap">B1–B2–C1 · продвинутый уровень</div></div>
+      <div class="shot"><img src="assets/platform/p4-slova.jpg" alt="База слов на платформе" loading="lazy"><div class="cap">База слов с фильтрами</div></div>
+    </div>
+    <div class="phones rv d2">
+      <div class="phone"><img src="assets/platform/m1-youtube.jpg" alt="Каталог YouTube по уровням, мобильная версия" loading="lazy"><div class="cap">YouTube по уровням</div></div>
+      <div class="phone"><img src="assets/platform/m2-cycle.jpg" alt="Мобильная версия платформы" loading="lazy"><div class="cap">Учебный цикл: одно занятие — пять ступеней</div></div>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:26px">
+    <div class="price rv">
+      <div class="tag">[ доступ ]</div>
+      <div class="amt">$30</div>
+      <div class="sub">Один раз. Доступ навсегда.</div>
+      <a class="btn wide" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Приобрести доступ →</a>
+      <div class="note">Открывается сразу после оплаты. Обновления входят в цену.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ЗАКЛЮЧЕНИЕ ======================= -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="story rv">
+      <div class="sep"></div>
+      <p>Послелоги выглядят страшно, пока вы учите их списком. Списком там двадцать два пункта и сто форм.</p>
+      <p>Механизмом там один пункт.</p>
+      <p class="punch">Слово в родительный, послелог в притяжательный, сверху падеж.</p>
+      <p>Мехмет, кстати, ключи так и не забрал.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap-wide">
+    <p style="margin-bottom:6px"><b>Alterna Türkçe</b> — авторские разборы турецкого. Тимур Ахметов.</p>
+    <p style="margin-bottom:18px">Послелоги, изафет, падежи и местоимения — разбор с анимациями и тренажёрами.</p>
+    <p style="margin:0"><a href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Платформа A0 → C1 · $30 навсегда</a></p>
+  </div>
+</footer>
+
+</div><!-- /sheet -->
+
+<script>
+(function(){
+'use strict';
+
+/* ---------- PROGRESS BAR ---------- */
+var bar=document.getElementById('bar');
+function onScroll(){
+  var h=document.documentElement.scrollHeight-window.innerHeight;
+  bar.style.width=(h>0?(window.scrollY/h)*100:0)+'%';
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- REVEAL ---------- */
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+/* ---------- SPEECH ---------- */
+var voices=[];
+function loadVoices(){ try{voices=window.speechSynthesis?speechSynthesis.getVoices():[]}catch(e){voices=[]} }
+loadVoices();
+if(window.speechSynthesis) speechSynthesis.onvoiceschanged=loadVoices;
+function say(text,btn){
+  if(!window.speechSynthesis) return;
+  try{
+    speechSynthesis.cancel();
+    var u=new SpeechSynthesisUtterance(text);
+    u.lang='tr-TR'; u.rate=.86;
+    var v=voices.filter(function(x){return /^tr/i.test(x.lang)})[0];
+    if(v) u.voice=v;
+    speechSynthesis.speak(u);
+    if(btn){btn.classList.add('play');setTimeout(function(){btn.classList.remove('play')},600)}
+  }catch(e){}
+}
+
+/* ---------- HERO MORPH ---------- */
+var heroSeq=[
+  {t:'masa',c:'root'},{t:'+',c:'eq'},{t:'nın',c:'aff'},{t:'+',c:'eq'},
+  {t:'üst',c:'root'},{t:'+',c:'eq'},{t:'ü',c:'aff'},{t:'+',c:'eq'},{t:'nde',c:'aff'},
+  {t:'=',c:'eq'},{t:'на столе',c:'res'}
+];
+var hm=document.getElementById('heroMorph');
+heroSeq.forEach(function(s,i){
+  var el=document.createElement('span');
+  el.className='chip '+s.c; el.textContent=s.t;
+  el.style.animationDelay=(0.15+i*0.09)+'s';
+  hm.appendChild(el);
+});
+
+/* ---------- CONSTRUCTOR ---------- */
+var steps=[
+  {parts:[{t:'masa',c:'r'},{t:'üst',c:'p'}],
+   gloss:'<b>masa</b> — стол · <b>üst</b> — верх',
+   note:'Два обычных существительных. Никаких предлогов в турецком нет — есть слово «верх».'},
+  {parts:[{t:'masa',c:'r'},{t:'+',c:'plus'},{t:'nın',c:'g'}],
+   gloss:'<b>masanın</b> — сто́ла',
+   note:'Шаг 1. Первое слово уходит в родительный падеж: -ın / -in / -un / -ün. После гласной добавляется -n-: masa → masa<b>nın</b>.'},
+  {parts:[{t:'üst',c:'p'},{t:'+',c:'plus'},{t:'ü',c:'g'}],
+   gloss:'<b>üstü</b> — его верх',
+   note:'Шаг 2. Послелог получает притяжательный аффикс 3-го лица: -ı / -i / -u / -ü. Буквально «верх его».'},
+  {parts:[{t:'üstü',c:'p'},{t:'+',c:'plus'},{t:'n',c:'g'},{t:'+',c:'plus'},{t:'de',c:'g'}],
+   gloss:'<b>üstünde</b> — на его верхе',
+   note:'Шаг 3. Сверху падеж: местный -de. Между притяжательным и падежом обязательно встаёт буфер <b>-n-</b>.'},
+  {parts:[{t:'masanın',c:'l'},{t:'üstünde',c:'l'}],
+   gloss:'дословно: «сто́ла верх-его-в»',
+   note:'Готово. <b>masanın üstünde</b> — «на столе». Та же схема работает со всеми двадцатью двумя послелогами.'}
+];
+var ci=0;
+var cWord=document.getElementById('consWord'),cGloss=document.getElementById('consGloss'),
+    cNote=document.getElementById('consNote'),cDots=document.getElementById('consDots'),
+    cPrev=document.getElementById('consPrev'),cNext=document.getElementById('consNext');
+steps.forEach(function(_,i){
+  var d=document.createElement('button'); d.className='dot'; d.setAttribute('aria-label','Шаг '+(i+1));
+  d.onclick=function(){ci=i;renderCons()}; cDots.appendChild(d);
+});
+function renderCons(){
+  cWord.innerHTML='';
+  steps[ci].parts.forEach(function(p,i){
+    var s=document.createElement('span');
+    s.className='mo '+p.c; s.textContent=p.t;
+    s.style.animationDelay=(i*0.07)+'s';
+    cWord.appendChild(s);
+  });
+  cGloss.innerHTML=steps[ci].gloss;
+  cNote.innerHTML=steps[ci].note;
+  cNote.style.animation='none'; void cNote.offsetWidth; cNote.style.animation='';
+  Array.prototype.forEach.call(cDots.children,function(d,i){d.classList.toggle('on',i===ci)});
+  cPrev.disabled=(ci===0); cNext.disabled=(ci===steps.length-1);
+}
+cPrev.onclick=function(){if(ci>0){ci--;renderCons()}};
+cNext.onclick=function(){if(ci<steps.length-1){ci++;renderCons()}};
+renderCons();
+// автопроигрывание один раз при появлении
+var consIO=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting){
+      consIO.disconnect();
+      var t=setInterval(function(){
+        if(ci<steps.length-1){ci++;renderCons()} else clearInterval(t);
+      },1900);
+      document.querySelector('.cons').addEventListener('click',function(){clearInterval(t)},{once:true});
+    }
+  });
+},{threshold:.5});
+consIO.observe(document.querySelector('.cons'));
+
+/* ---------- ROOM MAP ---------- */
+var room=[
+  {k:'üstünde', tr:'masanın üstünde', ru:'на столе', gl:'«сто́ла верх-его-в»', x:192,y:126},
+  {k:'altında', tr:'masanın altında', ru:'под столом', gl:'«сто́ла низ-его-в»', x:192,y:184},
+  {k:'önünde', tr:'masanın önünde', ru:'перед столом', gl:'«сто́ла перёд-его-в»', x:192,y:232},
+  {k:'arkasında',tr:'masanın arkasında',ru:'за столом', gl:'«сто́ла зад-его-в»', x:250,y:120},
+  {k:'yanında', tr:'masanın yanında', ru:'рядом со столом', gl:'«сто́ла бок-его-в»', x:72,y:196},
+  {k:'içinde', tr:'kutunun içinde', ru:'внутри коробки', gl:'«коробки нутро-его-в»', x:339,y:194},
+  {k:'arasında',tr:'masa ile kutu arasında',ru:'между столом и коробкой',gl:'«стол с коробка промежуток-в»',x:292,y:200}
+];
+var ball=document.getElementById('ball'),
+    rp=document.getElementById('roomPills'),
+    rTr=document.getElementById('roomTr'),rRu=document.getElementById('roomRu'),rGl=document.getElementById('roomGl');
+function setRoom(i){
+  var d=room[i];
+  ball.setAttribute('transform','translate('+d.x+','+d.y+')');
+  rTr.textContent=d.tr; rRu.textContent=d.ru; rGl.textContent='дословно: '+d.gl;
+  Array.prototype.forEach.call(rp.children,function(b,j){b.classList.toggle('on',j===i)});
+}
+room.forEach(function(d,i){
+  var b=document.createElement('button'); b.className='pill'; b.textContent=d.k;
+  b.onclick=function(){setRoom(i)}; rp.appendChild(b);
+});
+setRoom(0);
+document.getElementById('roomSpk').onclick=function(){say(rTr.textContent,this)};
+
+/* ---------- ROOTS ---------- */
+var roots=[
+  ['üst','сверху, наверх','masanın üstünde — на столе'],
+  ['alt','снизу, под','ağacın altında — под деревом'],
+  ['iç','внутри','evin içinde — внутри дома'],
+  ['dış','снаружи, за','şehrin dışında — за городом'],
+  ['ön','впереди, перед','okulun önünde — перед школой'],
+  ['arka','сзади, за','binanın arkasında — за зданием'],
+  ['yan','рядом с','kapının yanında — рядом с дверью'],
+  ['ara','между','iki ev arasında — между двумя домами'],
+  ['orta','посередине','sınıfın ortasında — посреди класса'],
+  ['karşı','напротив','otelin karşısında — напротив отеля'],
+  ['etraf','вокруг','masanın etrafında — вокруг стола'],
+  ['çevre','вокруг, окрестность','gölün çevresinde — вокруг озера'],
+  ['civar','вокруг, поблизости','köyün civarında — в окрестностях деревни'],
+  ['kenar','край, с краю','yolun kenarında — на обочине дороги'],
+  ['üzer','поверх, на','masanın üzerinde — на столе'],
+  ['baş','начало, во главе','masanın başında — во главе стола'],
+  ['son','конец','ayın sonunda — в конце месяца'],
+  ['yukarı','верх, вверх','yukarıya çıktı — поднялся наверх'],
+  ['aşağı','низ, вниз','aşağıya indi — спустился вниз'],
+  ['ileri','вперёд','ileriye baktı — посмотрел вперёд'],
+  ['geri','назад, сзади','geriye döndü — обернулся назад'],
+  ['sağ','право','kapının sağında — справа от двери'],
+  ['sol','лево','kapının solunda — слева от двери']
+];
+var tb=document.querySelector('#rootsTable tbody');
+roots.forEach(function(r,i){
+  var tr=document.createElement('tr');
+  if(i>=8) tr.className='hid';
+  tr.innerHTML='<td>'+r[0]+'</td><td>'+r[1]+'<i class="sub">'+r[2]+'</i></td>';
+  tb.appendChild(tr);
+});
+var rb=document.getElementById('rootsBox');
+document.getElementById('showAll').onclick=function(){
+  var open=rb.classList.toggle('open');
+  document.getElementById('rootsTable').classList.toggle('open',open);
+  document.getElementById('showAllTxt').textContent=open?'Свернуть':'Показать всё';
+};
+
+/* ---------- HARMONY ---------- */
+var harm=[
+  {w:'masa',v:'a',aff:'nın',res:'masanın',ru:'сто́ла',note:'Последняя гласная <b>a</b> → группа -ın. Слово кончается на гласную, поэтому добавляется -n-.'},
+  {w:'ev',v:'e',aff:'in',res:'evin',ru:'до́ма',note:'Последняя гласная <b>e</b> → -in. Слово кончается на согласную, прокладка не нужна.'},
+  {w:'okul',v:'u',aff:'un',res:'okulun',ru:'шко́лы',note:'Последняя гласная <b>u</b> → -un.'},
+  {w:'göz',v:'ö',aff:'ün',res:'gözün',ru:'гла́за',note:'Последняя гласная <b>ö</b> → -ün.'},
+  {w:'kedi',v:'i',aff:'nin',res:'kedinin',ru:'ко́шки',note:'Последняя гласная <b>i</b> → -in, плюс -n- после гласной.'},
+  {w:'orman',v:'a',aff:'ın',res:'ormanın',ru:'ле́са',note:'Последняя гласная <b>a</b> → -ın.'},
+  {w:'köy',v:'ö',aff:'ün',res:'köyün',ru:'дере́вни',note:'Последняя гласная <b>ö</b> → -ün.'},
+  {w:'araba',v:'a',aff:'nın',res:'arabanın',ru:'маши́ны',note:'Последняя гласная <b>a</b> → -ın, плюс -n- после гласной.'}
+];
+var hp=document.getElementById('harmPills'),hs=document.getElementById('harmStack'),hn=document.getElementById('harmNote');
+function setHarm(i){
+  var d=harm[i];
+  var idx=d.w.lastIndexOf(d.v);
+  var marked=idx>=0 ? d.w.slice(0,idx)+'<span class="vowel">'+d.v+'</span>'+d.w.slice(idx+1) : d.w;
+  hs.innerHTML='<span class="mo r">'+marked+'</span><span class="mo plus">+</span><span class="mo g">'+d.aff+'</span><span class="mo plus">=</span><span class="mo l">'+d.res+'</span>';
+  hn.innerHTML=d.note+' &nbsp;·&nbsp; «'+d.ru+'»';
+  Array.prototype.forEach.call(hp.children,function(b,j){b.classList.toggle('on',j===i)});
+}
+harm.forEach(function(d,i){
+  var b=document.createElement('button'); b.className='pill'; b.textContent=d.w;
+  b.onclick=function(){setHarm(i)}; hp.appendChild(b);
+});
+setHarm(0);
+
+/* ---------- CASES ---------- */
+var cases=[
+  {name:'где?',full:'Местный падеж',aff:'-de / -da',dir:'in',
+   ex:[['Evin içinde oturuyorum.','Я сижу внутри дома.'],['Şehrin merkezinde buluşalım.','Давай встретимся в центре города.']]},
+  {name:'куда?',full:'Направительный падеж',aff:'-e / -a',dir:'to',
+   ex:[['Okulun kapısına doğru yürüdük.','Мы пошли в сторону двери школы.'],['Şehrin dışına çıkalım.','Давай выйдем за город.']]},
+  {name:'откуда?',full:'Исходный падеж',aff:'-den / -dan',dir:'from',
+   ex:[['Ormanın içinden geçtik.','Мы прошли через лес.'],['Köyün dışından geldik.','Мы пришли из-за пределов деревни.']]},
+  {name:'что?',full:'Винительный падеж',aff:'-ı / -i / -u / -ü',dir:'none',
+   ex:[['Kitabın içeriğini okudum.','Я прочитал содержание книги.'],['İşin durumunu anlat.','Расскажи о состоянии работы.']]}
+];
+var ct=document.getElementById('caseTabs'),cp=document.getElementById('casePanels'),cd=document.getElementById('caseDir');
+cases.forEach(function(c,i){
+  var b=document.createElement('button'); b.className='tab'+(i===0?' on':'');
+  b.innerHTML=c.name+' <span style="opacity:.62;font-weight:600">'+c.aff+'</span>';
+  b.onclick=function(){setCase(i)}; ct.appendChild(b);
+
+  var p=document.createElement('div'); p.className='case-panel'+(i===0?' on':'');
+  var h=document.createElement('div'); h.className='tag'; h.style.marginBottom='10px';
+  h.textContent='[ '+c.full+' · '+c.aff+' ]'; p.appendChild(h);
+  c.ex.forEach(function(e){
+    var d=document.createElement('div'); d.className='ex';
+    d.innerHTML='<div class="t"><span>'+e[0]+'</span><button class="spk" data-say="'+e[0]+'" aria-label="Прослушать">🔊</button></div><div class="r">'+e[1]+'</div>';
+    p.appendChild(d);
+  });
+  cp.appendChild(p);
+});
+function setCase(i){
+  Array.prototype.forEach.call(ct.children,function(b,j){b.classList.toggle('on',j===i)});
+  Array.prototype.forEach.call(cp.children,function(b,j){b.classList.toggle('on',j===i)});
+  var d=cases[i].dir;
+  if(d==='in')        cd.innerHTML='<span class="dir-house" style="width:66px;height:66px;font-size:24px">🏠</span><span class="dir-dot" style="position:relative;left:-40px;top:14px"></span>';
+  else if(d==='to')   cd.innerHTML='<span class="dir-dot"></span><span class="dir-arw"></span><span class="dir-house">🏠</span>';
+  else if(d==='from') cd.innerHTML='<span class="dir-house">🏠</span><span class="dir-arw"></span><span class="dir-dot"></span>';
+  else                cd.innerHTML='<span class="dir-house" style="background:var(--coral-soft);border-color:var(--coral)">📖</span>';
+  // подтягиваем активную вкладку в видимую часть горизонтальной ленты
+  var t=ct.children[i];
+  ct.scrollTo({left:Math.max(0,t.offsetLeft-(ct.clientWidth-t.offsetWidth)/2),behavior:'smooth'});
+}
+setCase(0);
+cp.addEventListener('click',function(e){
+  var b=e.target.closest('[data-say]'); if(b) say(b.getAttribute('data-say'),b);
+});
+
+/* ---------- PRONOUNS ---------- */
+var prons=[
+  ['Benim yanımda','yanımda','рядом со мной'],
+  ['Senin önünde','önünde','перед тобой'],
+  ['Onun arkasında','arkasında','позади него'],
+  ['Bizim içimizde','içimizde','внутри нас'],
+  ['Sizin üstünüzde','üstünüzde','над вами'],
+  ['Onların arasında','aralarında','среди них']
+];
+var pt=document.querySelector('#pronTable tbody');
+prons.forEach(function(p){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td><span class="full">'+p[0]+'</span><span class="short">'+p[1]+'</span></td><td>'+p[2]+'</td>';
+  pt.appendChild(tr);
+});
+document.getElementById('pronSwitch').addEventListener('click',function(e){
+  var b=e.target.closest('button'); if(!b) return;
+  Array.prototype.forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});
+  document.getElementById('pronTable').classList.toggle('mode-short',b.dataset.mode==='short');
+});
+
+/* ---------- QUIZ ---------- */
+var qs=[
+  {q:'Какой аффикс получает ПЕРВОЕ существительное в двухаффиксном изафете?',
+   o:['-in / -ın / -un / -ün','-ı / -i / -u / -ü','-de / -da'],a:0,
+   fb:'Первое слово уходит в <b>родительный падеж</b>: kedi<b>nin</b>, araba<b>nın</b>. Притяжательный -ı/-i/-u/-ü достаётся второму слову.'},
+  {q:'Как правильно сказать «на столе»?',
+   o:['masanın üstünde','masaya üstünde','üstünde masanın'],a:0,
+   fb:'Порядок жёсткий: сначала слово в родительном, потом послелог. <b>masanın üstünde</b> — «сто́ла верх-его-в».'},
+  {q:'Откуда в «üstünde» буква -n- перед -de?',
+   o:['Это буфер после притяжательного аффикса','Это часть корня üst','Это показатель множественного числа'],a:0,
+   fb:'После притяжательного 3-го лица перед падежным окончанием всегда встаёт <b>-n-</b>: üstü + de → üstü<b>n</b>de.'},
+  {q:'«Ormanın içinden geçtik» — какой падеж стоит на послелоге?',
+   o:['Исходный: -den / -dan','Местный: -de / -da','Направительный: -e / -a'],a:0,
+   fb:'-den отвечает на «откуда / через что». <b>Ormanın içinden geçtik</b> — «мы прошли через лес».'},
+  {q:'Как звучит «benim yanımda» в разговорной речи?',
+   o:['yanımda','benim yanı','yanında'],a:0,
+   fb:'Личное местоимение обычно опускают — лицо уже видно по притяжательному аффиксу: <b>yanımda</b>.'}
+];
+var qi=0,score=0,qEl=document.getElementById('quiz');
+function renderQ(){
+  if(qi>=qs.length){
+    qEl.innerHTML='<div class="q-res"><div class="big">'+score+'/'+qs.length+'</div>'+
+      '<p class="lead" style="margin-bottom:20px">'+(score===5?'Механизм у вас в голове. Идеально.':score>=4?'Почти всё. Перечитайте шпаргалку — и будет пять.':score>=3?'Основа есть. Пройдите ещё раз конструктор.':'Вернитесь к конструктору и карте комнаты — там весь механизм.')+'</p>'+
+      '<button class="btn ghost" id="qAgain">Пройти заново</button></div>';
+    document.getElementById('qAgain').onclick=function(){qi=0;score=0;renderQ()};
+    return;
+  }
+  var d=qs[qi];
+  var dots='';
+  for(var i=0;i<qs.length;i++) dots+='<i class="'+(i<qi?'ok':i===qi?'on':'')+'"></i>';
+  qEl.innerHTML='<div class="q-top"><span class="q-count">Вопрос '+(qi+1)+' из '+qs.length+'</span><span class="q-dots">'+dots+'</span></div>'+
+    '<div class="q-text">'+d.q+'</div><div id="qOpts"></div><div class="q-fb" id="qFb"></div>';
+  var box=document.getElementById('qOpts');
+  d.o.forEach(function(t,i){
+    var b=document.createElement('button'); b.className='opt'; b.textContent=t;
+    b.onclick=function(){
+      if(box.dataset.done) return; box.dataset.done='1';
+      Array.prototype.forEach.call(box.children,function(x){x.classList.add('done')});
+      if(i===d.a){b.classList.add('ok');score++;}
+      else{b.classList.add('no');box.children[d.a].classList.add('ok');}
+      var fb=document.getElementById('qFb');
+      fb.innerHTML=d.fb+'<div style="margin-top:12px"><button class="btn ghost" style="padding:11px 20px;font-size:14px" id="qNext">'+(qi===qs.length-1?'Показать результат':'Следующий вопрос')+' →</button></div>';
+      fb.classList.add('show');
+      document.getElementById('qNext').onclick=function(){qi++;renderQ()};
+    };
+    box.appendChild(b);
+  });
+}
+renderQ();
+
+/* ---------- FLASHCARDS ---------- */
+var fcs=[
+  ['içinde','внутри','evin içinde — внутри дома'],
+  ['altında','под','masanın altında — под столом'],
+  ['karşısında','напротив','otelin karşısında — напротив отеля'],
+  ['etrafında','вокруг','masanın etrafında — вокруг стола'],
+  ['arasında','между','iki ev arasında — между двумя домами'],
+  ['dışında','снаружи, за пределами','şehrin dışında — за городом']
+];
+var cw=document.getElementById('cards');
+fcs.forEach(function(c){
+  var d=document.createElement('div'); d.className='fc'; d.tabIndex=0; d.setAttribute('role','button');
+  d.innerHTML='<div class="fc-in"><div class="fc-f"><b>'+c[0]+'</b><span>нажмите</span></div>'+
+    '<div class="fc-b"><b>'+c[1]+'</b><span>'+c[2]+'</span></div></div>';
+  function flip(){d.classList.toggle('flip'); if(d.classList.contains('flip')) say(c[0]);}
+  d.onclick=flip;
+  d.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+  cw.appendChild(d);
+});
+
+})();
+</script>
+</body>
+</html>
