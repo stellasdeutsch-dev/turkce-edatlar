@@ -136,19 +136,6 @@ mark{background:linear-gradient(transparent 58%,#FFE9A8 58%);color:inherit;paddi
 
 /* hero morph strip */
 .morph{background:#fff;border-radius:var(--r-lg) var(--r-lg) 0 0;padding:26px 0 30px;position:relative;z-index:3}
-.morph-in{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 16px}
-.chip{
-  display:inline-flex;align-items:center;padding:9px 15px;border-radius:11px;
-  font-weight:700;font-size:clamp(15px,4.4vw,21px);letter-spacing:-.01em;
-  background:var(--card);border:1.5px solid var(--line);
-  opacity:0;transform:translateY(10px) scale(.94);
-  animation:pop .5s cubic-bezier(.2,.9,.3,1) forwards;
-}
-.chip.root{background:#EFF3FF;border-color:#DCE5FF;color:#2B4BB0}
-.chip.aff{background:var(--coral-soft);border-color:#FFD8D8;color:var(--coral-d)}
-.chip.eq{background:none;border:0;color:var(--ink-3);font-weight:600}
-.chip.res{background:var(--green-soft);border-color:#DCE8C0;color:var(--green-dk)}
-@keyframes pop{to{opacity:1;transform:none}}
 
 /* ============ CARDS ============ */
 .card{
@@ -182,17 +169,6 @@ mark{background:linear-gradient(transparent 58%,#FFE9A8 58%);color:inherit;paddi
 .story p.punch{font-weight:700;font-size:clamp(19px,5vw,25px);line-height:1.22;margin:26px 0}
 .story .sep{width:36px;height:3px;background:var(--coral);border-radius:2px;margin:30px 0}
 
-/* ============ FLIP RU/TR ============ */
-.flip{display:grid;gap:12px}
-.flip-row{
-  display:flex;align-items:center;gap:10px;padding:18px;border-radius:var(--r-sm);
-  background:var(--card);border:1px solid var(--line);flex-wrap:wrap;
-}
-.flip-row .lbl{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);width:100%;margin-bottom:2px}
-.w{padding:8px 14px;border-radius:10px;font-weight:700;font-size:clamp(16px,4.6vw,22px);background:#fff;border:1.5px solid var(--line)}
-.w.helper{background:var(--coral-soft);border-color:#FFD8D8;color:var(--coral-d)}
-.w.helper.after{background:var(--green-soft);border-color:#DCE8C0;color:var(--green-dk)}
-.arw{color:var(--ink-3);font-weight:700}
 
 /* ============ CONSTRUCTOR ============ */
 .cons{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 18px;overflow:hidden}
@@ -280,11 +256,6 @@ td .sub b{color:var(--coral-d);font-weight:800}
 .harm{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
 .harm .pill{background:#fff}
 .harm .pill.on{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 8px 18px rgba(22,24,27,.22)}
-.harm-out{padding:20px;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm)}
-.harm-out .tiny{text-align:left}
-.harm-out .stack{display:flex;gap:5px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:10px}
-.vowel{color:var(--coral);position:relative}
-.vowel::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2.5px;background:var(--coral);border-radius:2px}
 
 /* ============ CASE TABS ============ */
 .tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
@@ -299,14 +270,6 @@ td .sub b{color:var(--coral-d);font-weight:800}
 .ex{padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:10px}
 .ex .t{font-weight:800;font-size:17px;color:var(--green-dk);letter-spacing:-.015em;margin-bottom:3px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .ex .r{font-size:14.5px;color:var(--ink-2)}
-.dir{display:flex;align-items:center;justify-content:center;gap:0;padding:18px 0 6px}
-.dir-house{width:52px;height:52px;border-radius:14px;background:var(--green-soft);border:2px solid var(--green);display:grid;place-items:center;font-size:22px;flex:none}
-.dir-arw{height:2.5px;background:var(--coral);flex:1;max-width:110px;position:relative;border-radius:2px}
-.dir-arw::after{content:"";position:absolute;right:-1px;top:-4px;border-left:9px solid var(--coral);border-top:5.5px solid transparent;border-bottom:5.5px solid transparent}
-.dir-arw.rev::after{right:auto;left:-1px;border-left:0;border-right:9px solid var(--coral)}
-.dir-arw.none{background:#DCDCD6}
-.dir-arw.none::after{display:none}
-.dir-dot{width:13px;height:13px;border-radius:50%;background:var(--coral);flex:none}
 
 /* ============ PRONOUN SWITCH ============ */
 .switch{display:inline-flex;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:4px;gap:3px;margin-bottom:16px}
@@ -419,12 +382,197 @@ footer b{color:#fff;font-weight:700}
 footer a{color:var(--green);text-decoration:none}
 footer a:hover{text-decoration:underline}
 
+/* ============ ОБЩЕЕ ДЛЯ АНИМАЦИЙ ============ */
+.anim-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 16px;overflow:hidden}
+@media(min-width:768px){.anim-box{padding:28px}}
+.anim-cap{
+  min-height:66px;display:flex;align-items:center;justify-content:center;text-align:center;
+  font-size:14.5px;line-height:1.45;color:var(--ink-2);font-weight:500;padding:0 4px;
+}
+@media(min-width:560px){.anim-cap{min-height:46px}}
+.anim-cap>span{display:block}
+.anim-cap b{color:var(--ink);font-weight:700}
+@keyframes capIn{from{opacity:.15;transform:translateY(5px)}to{opacity:1;transform:none}}
+.replay{
+  display:inline-flex;align-items:center;gap:7px;margin:14px auto 0;padding:10px 18px;border-radius:11px;
+  background:#fff;border:1.5px solid var(--line);font-size:13.5px;font-weight:700;color:var(--ink-2);transition:.16s;
+}
+.replay:hover{background:#F3F3EF;border-color:#d5d5cd;color:var(--ink)}
+.center{display:flex;justify-content:center}
+.steps{display:flex;gap:5px;justify-content:center;margin-top:14px}
+.steps i{width:6px;height:6px;border-radius:50%;background:#DEDED8;display:block;transition:all .3s}
+.steps i.on{background:var(--coral);width:20px;border-radius:3px}
+
+/* ============ HERO: бесконечная сборка ============ */
+.hloop{position:relative;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0 14px}
+.hl-row{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;height:96px}
+.hl{
+  padding:8px 14px;border-radius:11px;font-weight:800;white-space:nowrap;
+  font-size:clamp(16px,4.7vw,24px);letter-spacing:-.02em;border:1.5px solid transparent;
+}
+.hl.root{background:#EFF3FF;border-color:#DCE5FF;color:#2B4BB0}
+.hl.aff{background:var(--coral-soft);border-color:#FFD8D8;color:var(--coral-d)}
+.hl.res{background:var(--green-soft);border-color:#DCE8C0;color:var(--green-dk)}
+.hl.op{background:none;border:0;color:var(--ink-3);font-weight:600;padding:0 1px}
+.hl.enter{animation:hlDrop .5s cubic-bezier(.25,1.3,.4,1) both}
+.hl.settle{animation:hlSettle .45s cubic-bezier(.25,1.3,.4,1) both}
+.hl.glow{animation:hlGlow 1.1s ease both}
+@keyframes hlDrop{0%{opacity:0;transform:translateY(-26px) scale(.8) rotate(-6deg)}100%{opacity:1;transform:none}}
+@keyframes hlSettle{0%{opacity:0;transform:translateY(9px) scale(.9)}100%{opacity:1;transform:none}}
+@keyframes hlGlow{0%{box-shadow:0 0 0 0 rgba(156,187,95,.5)}55%{box-shadow:0 0 0 12px rgba(156,187,95,0)}100%{box-shadow:0 0 0 0 rgba(156,187,95,0)}}
+.hl-cap{font-size:13px;font-weight:600;color:var(--ink-3);text-align:center;height:38px;display:flex;align-items:center;justify-content:center}
+
+/* ============ SVG-СХЕМА «ПЕРЕВОРОТ» ============ */
+.swap svg{width:100%;max-width:420px;margin:0 auto;display:block;height:auto;font-family:'Onest','Manrope',sans-serif}
+.sw-box{opacity:0;transform:translateY(8px);transition:opacity .45s cubic-bezier(.2,.8,.3,1),transform .45s cubic-bezier(.2,.8,.3,1);transform-box:fill-box;transform-origin:50% 50%}
+.sw-box.on{opacity:1;transform:none}
+.sw-box.pop{animation:swPop .55s cubic-bezier(.25,1.4,.4,1) both}
+@keyframes swPop{0%{opacity:0;transform:scale(.55)}70%{opacity:1;transform:scale(1.09)}100%{opacity:1;transform:scale(1)}}
+.sw-path{stroke-dasharray:330;stroke-dashoffset:330;transition:stroke-dashoffset .85s cubic-bezier(.4,0,.25,1)}
+.sw-path.on{stroke-dashoffset:0}
+.sw-head{opacity:0;transition:opacity .25s .7s}
+.sw-head.on{opacity:1}
+
+/* ============ СТОЛКНОВЕНИЕ: БУФЕР -n- ============ */
+.clash{position:relative;height:104px;display:flex;align-items:center;justify-content:center}
+.cl-row{position:relative;display:flex;align-items:center;justify-content:center}
+.cl{
+  min-width:88px;text-align:center;padding:11px 10px;border-radius:12px;font-weight:800;
+  font-size:clamp(19px,5.6vw,28px);letter-spacing:-.02em;border:1.5px solid var(--line);background:#fff;
+  transition:transform .5s cubic-bezier(.3,1.15,.4,1),background .45s,border-color .45s,color .45s;
+}
+.cl-n{
+  position:absolute;left:50%;top:50%;z-index:2;
+  min-width:44px;text-align:center;padding:11px 6px;border-radius:12px;font-weight:800;
+  font-size:clamp(19px,5.6vw,28px);letter-spacing:-.02em;
+  background:var(--coral);border:1.5px solid var(--coral-d);color:#fff;
+  transform:translate(-50%,-190%) scale(.2);opacity:0;
+  transition:transform .62s cubic-bezier(.3,1.5,.4,1),opacity .3s;
+}
+.cl-x{
+  position:absolute;left:50%;top:-2px;transform:translateX(-50%) scale(.4);opacity:0;
+  font-size:26px;font-weight:800;color:var(--coral);transition:transform .3s,opacity .3s;pointer-events:none;
+}
+.cl-ok{
+  position:absolute;left:50%;top:-4px;transform:translateX(-50%) scale(.4);opacity:0;
+  font-size:22px;transition:transform .35s,opacity .3s;pointer-events:none;
+}
+/* этапы */
+.clash[data-s="0"] .cl-a{transform:translateX(-58px)}
+.clash[data-s="0"] .cl-b{transform:translateX(58px)}
+.clash[data-s="1"] .cl-a,.clash[data-s="1"] .cl-b{transform:none}
+.clash[data-s="2"] .cl-a{transform:translateX(-7px);background:var(--coral-soft);border-color:var(--coral);color:var(--coral-d)}
+.clash[data-s="2"] .cl-b{transform:translateX(7px);background:var(--coral-soft);border-color:var(--coral);color:var(--coral-d)}
+.clash[data-s="2"] .cl-x{opacity:1;transform:translateX(-50%) scale(1)}
+.clash[data-s="3"] .cl-a{transform:translateX(-30px)}
+.clash[data-s="3"] .cl-b{transform:translateX(30px)}
+.clash[data-s="3"] .cl-n{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.clash[data-s="4"] .cl-a{transform:translateX(-30px);background:var(--green-soft);border-color:var(--green);color:var(--green-dk)}
+.clash[data-s="4"] .cl-b{transform:translateX(30px);background:var(--green-soft);border-color:var(--green);color:var(--green-dk)}
+.clash[data-s="4"] .cl-n{opacity:1;transform:translate(-50%,-50%) scale(1);background:var(--green);border-color:var(--green-d)}
+.clash[data-s="4"] .cl-ok{opacity:1;transform:translateX(-50%) scale(1)}
+
+/* ============ МАТРИЦА ГАРМОНИИ ============ */
+.vh{position:relative}
+/* блочный, а не flex: во flex подсвеченная гласная стала бы отдельным элементом
+   и оторвалась бы от слова пробелом (ked i вместо kedi) */
+.vh-word{
+  min-height:52px;line-height:52px;text-align:center;
+  font-size:clamp(21px,6vw,30px);font-weight:800;letter-spacing:-.02em;color:#2B4BB0;
+}
+.vh-v{position:relative;color:var(--coral);transition:transform .3s}
+.vh-v.beat{animation:vhBeat .6s cubic-bezier(.3,1.4,.4,1) 2}
+@keyframes vhBeat{0%,100%{transform:scale(1)}45%{transform:scale(1.4)}}
+.vh-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.vh-cell{
+  padding:13px 8px;border-radius:14px;background:#fff;border:1.5px solid var(--line);text-align:center;
+  transition:transform .35s cubic-bezier(.3,1.3,.4,1),background .3s,border-color .3s,box-shadow .3s;
+}
+.vh-cell b{display:block;font-size:15px;font-weight:800;color:var(--ink-3);letter-spacing:.04em;transition:color .3s}
+.vh-cell span{display:block;font-size:17px;font-weight:800;color:var(--ink);margin-top:3px;letter-spacing:-.01em;transition:color .3s}
+.vh-cell.on{background:var(--green);border-color:var(--green-d);transform:translateY(-3px) scale(1.04);box-shadow:var(--shadow-green)}
+.vh-cell.on b{color:rgba(255,255,255,.82)}
+.vh-cell.on span{color:#fff}
+.vh-fly{
+  position:absolute;left:0;top:0;pointer-events:none;opacity:0;z-index:5;
+  font-size:clamp(21px,6vw,30px);font-weight:800;color:var(--coral);
+}
+.vh-res{
+  margin-top:12px;padding:15px;border-radius:14px;background:var(--green-soft);border:1.5px solid #DCE8C0;
+  text-align:center;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s;
+}
+.vh-res.show{opacity:1;transform:none}
+.vh-res .big{font-size:clamp(20px,5.6vw,26px);font-weight:800;color:var(--green-dk);letter-spacing:-.02em}
+.vh-res .sm{font-size:13.5px;color:var(--ink-2);margin-top:5px;line-height:1.45}
+
+/* ============ СЦЕПКА ИЗАФЕТА ============ */
+.snap{position:relative}
+.sn-stage{display:flex;align-items:center;justify-content:center;gap:8px;height:80px;flex-wrap:wrap}
+.sn-b{
+  display:inline-flex;align-items:center;padding:11px 4px 11px 14px;border-radius:13px;
+  background:#fff;border:1.5px solid var(--line);font-weight:800;letter-spacing:-.02em;
+  font-size:clamp(17px,4.8vw,25px);transition:transform .55s cubic-bezier(.3,1.2,.4,1),border-color .4s,background .4s;
+}
+.sn-b.linked{border-color:var(--green);background:var(--green-soft)}
+.sn-core{font-style:normal;color:#2B4BB0}
+.sn-core .soft{color:var(--coral);transition:color .4s}
+.sn-aff{
+  font-style:normal;display:inline-block;overflow:hidden;white-space:nowrap;
+  max-width:0;opacity:0;margin-right:0;padding-right:0;
+  transition:max-width .5s cubic-bezier(.3,1,.4,1),opacity .35s,margin-right .5s,padding-right .5s;
+}
+.sn-aff.grow{max-width:110px;opacity:1;margin-right:10px;padding-right:0}
+.sn-aff.gen{color:var(--coral-d)}
+.sn-aff.pos{color:#7038B8}
+.sn-brace{display:block;width:100%;max-width:340px;margin:2px auto 0;height:auto}
+.sn-brace path{stroke-dasharray:460;stroke-dashoffset:460;transition:stroke-dashoffset .9s cubic-bezier(.4,0,.25,1)}
+.sn-brace.on path{stroke-dashoffset:0}
+.sn-tag{
+  text-align:center;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--green-dk);opacity:0;transition:opacity .4s;margin-top:-2px;
+}
+.sn-tag.on{opacity:1}
+
+/* ============ СЦЕНА ПАДЕЖЕЙ ============ */
+.scene{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 10px 8px;margin-bottom:16px}
+.scene svg{width:100%;max-width:340px;margin:0 auto;display:block;height:auto}
+#scDot{transform-box:view-box;transform-origin:0 0;transform:translate(160px,82px);opacity:0}
+#scDotC,#scRing{transform-box:fill-box;transform-origin:50% 50%}
+/* переключаем дом/книгу через display: однозначно и без гонок с переходами */
+#scBook{display:none}
+.sc-what #scBook{display:block;animation:fadeSwap .4s ease both}
+.sc-what #scHouse{display:none}
+@keyframes fadeSwap{from{opacity:0}to{opacity:1}}
+.sc-in   #scDot{opacity:1;animation:none}
+.sc-in   #scRing{animation:scRing 2s ease-out infinite}
+.sc-to   #scDot{animation:scTo 3s cubic-bezier(.45,0,.25,1) infinite}
+.sc-from #scDot{animation:scFrom 3s cubic-bezier(.45,0,.25,1) infinite}
+.sc-what #scSweep{animation:scSweep 2.6s ease-in-out infinite}
+#scSweep{opacity:0}
+@keyframes scRing{0%{transform:scale(1);opacity:.65}100%{transform:scale(3.2);opacity:0}}
+@keyframes scTo{0%{transform:translate(20px,98px);opacity:0}12%{opacity:1}58%{transform:translate(160px,98px);opacity:1}76%{transform:translate(160px,82px);opacity:1}92%{transform:translate(160px,82px);opacity:1}100%{transform:translate(160px,82px);opacity:0}}
+@keyframes scFrom{0%{transform:translate(160px,82px);opacity:0}12%{opacity:1}28%{transform:translate(160px,98px);opacity:1}86%{transform:translate(300px,98px);opacity:1}100%{transform:translate(300px,98px);opacity:0}}
+@keyframes scSweep{0%{transform:translateY(0);opacity:0}12%{opacity:.9}88%{opacity:.9}100%{transform:translateY(34px);opacity:0}}
+
+/* ============ КОМНАТА: подсветка и приземление ============ */
+#ballIn{transform-box:fill-box;transform-origin:50% 50%}
+#ballIn.hop{animation:hop .5s cubic-bezier(.3,1.3,.4,1)}
+@keyframes hop{0%{transform:scale(1)}35%{transform:scale(1.22,.8)}70%{transform:scale(.9,1.14)}100%{transform:scale(1)}}
+.hl-obj{opacity:0;transition:opacity .35s}
+.hl-obj.on{opacity:1;animation:march 1.1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-24}}
+
+/* ============ СЧЁТЧИКИ ============ */
+.stat b{font-variant-numeric:tabular-nums}
+
 /* ============ REVEAL ============ */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.3,1),transform .7s cubic-bezier(.2,.8,.3,1)}
+.rv{transition:opacity .7s cubic-bezier(.2,.8,.3,1),transform .7s cubic-bezier(.2,.8,.3,1)}
+.js .rv{opacity:0;transform:translateY(22px)}
 .rv.in{opacity:1;transform:none}
 .rv.d1{transition-delay:.07s}.rv.d2{transition-delay:.14s}.rv.d3{transition-delay:.21s}
 </style>
 </head>
+<script>document.documentElement.className+=" js"</script>
 <body>
 <div id="bar"></div>
 <div class="sheet">
@@ -448,7 +596,10 @@ footer a:hover{text-decoration:underline}
     </div>
   </div>
   <div class="morph">
-    <div class="morph-in" id="heroMorph"></div>
+    <div class="hloop" id="heroLoop">
+      <div class="hl-row" id="hlRow"></div>
+      <div class="hl-cap" id="hlCap"></div>
+    </div>
   </div>
 </header>
 
@@ -477,20 +628,40 @@ footer a:hover{text-decoration:underline}
     <div class="rv">
       <div class="tag">[ шаг 1 · переворот ]</div>
       <h2>сначала переверните<br>слово</h2>
-      <p class="lead" style="margin-top:18px">В русском слово-помощник стоит <b style="color:var(--ink)">перед</b> существительным. В турецком — <b style="color:var(--ink)">после</b>. Отсюда и название: не предлог, а послелог.</p>
+      <p class="lead" style="margin-top:18px">В русском слово-помощник стоит <b style="color:var(--ink)">перед</b> существительным. В турецком — <b style="color:var(--ink)">после</b>. Посмотрите, как слова меняются местами:</p>
     </div>
 
-    <div class="flip rv d1" style="margin-top:24px">
-      <div class="flip-row">
-        <span class="lbl">Русский · помощник впереди</span>
-        <span class="w helper">на</span>
-        <span class="w">столе</span>
-      </div>
-      <div class="flip-row">
-        <span class="lbl">Турецкий · помощник сзади</span>
-        <span class="w">masa</span>
-        <span class="w helper after">üstünde</span>
-      </div>
+    <div class="anim-box swap rv d1" id="swapBox" style="margin-top:24px">
+      <svg viewBox="0 0 340 194" role="img" aria-label="Схема: слово и помощник меняются местами">
+        <text x="14" y="18" font-size="9" font-weight="800" letter-spacing="1.6" fill="#8A9099">РУССКИЙ</text>
+        <g class="sw-box" id="swRu1">
+          <rect x="14" y="26" width="74" height="42" rx="11" fill="#FFECEC" stroke="#FFD8D8" stroke-width="1.5"/>
+          <text x="51" y="53" font-size="19" font-weight="800" text-anchor="middle" fill="#E64A4A">на</text>
+        </g>
+        <g class="sw-box" id="swRu2">
+          <rect x="96" y="26" width="112" height="42" rx="11" fill="#FAFAF7" stroke="#EBEBE6" stroke-width="1.5"/>
+          <text x="152" y="53" font-size="19" font-weight="800" text-anchor="middle" fill="#16181B">столе</text>
+        </g>
+
+        <path class="sw-path" id="swP1" d="M152 70 C152 104 61 98 61 112" fill="none" stroke="#B4CE7C" stroke-width="2.5" stroke-linecap="round"/>
+        <path class="sw-head" id="swH1" d="M55 110 L61 124 L67 110 Z" fill="#B4CE7C"/>
+
+        <path class="sw-path" id="swP2" d="M51 70 C51 110 186 96 186 112" fill="none" stroke="#FB5B5B" stroke-width="2.5" stroke-linecap="round"/>
+        <path class="sw-head" id="swH2" d="M180 110 L186 124 L192 110 Z" fill="#FB5B5B"/>
+
+        <text x="14" y="140" font-size="9" font-weight="800" letter-spacing="1.6" fill="#8A9099">ТУРЕЦКИЙ</text>
+        <g class="sw-box" id="swTr1">
+          <rect x="14" y="148" width="94" height="42" rx="11" fill="#EFF3FF" stroke="#DCE5FF" stroke-width="1.5"/>
+          <text x="61" y="175" font-size="19" font-weight="800" text-anchor="middle" fill="#2B4BB0">masa</text>
+        </g>
+        <g class="sw-box" id="swTr2">
+          <rect x="116" y="148" width="140" height="42" rx="11" fill="#F0F5E3" stroke="#DCE8C0" stroke-width="1.5"/>
+          <text x="186" y="175" font-size="19" font-weight="800" text-anchor="middle" fill="#6E8C34">üstünde</text>
+        </g>
+      </svg>
+      <div class="anim-cap" id="swCap"></div>
+      <div class="steps" id="swSteps"></div>
+      <div class="center"><button class="replay" id="swReplay">↻ Показать ещё раз</button></div>
     </div>
 
     <div class="card flat rv d2" style="margin-top:20px">
@@ -521,9 +692,26 @@ footer a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="card flat rv d2" style="margin-top:18px">
-      <h4 style="margin-bottom:8px">Почему в <span class="tr">üstünde</span> вылезает лишняя «n»</h4>
-      <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.55">После притяжательного аффикса 3-го лица перед падежным окончанием всегда встаёт буфер <b style="color:var(--ink)">-n-</b>. <span class="tr">üstü</span> + <span class="tr">-de</span> → <span class="tr">üstü<b style="color:var(--coral-d)">n</b>de</span>. То же в <span class="tr">içinde</span>, <span class="tr">altında</span>, <span class="tr">yanında</span>. Запомните один раз — и вопрос закрыт.</p>
+    <div class="rv d2" style="margin-top:26px">
+      <div class="tag">[ шаг 2.5 · буфер ]</div>
+      <h3 style="margin:0 0 14px">почему вылезает<br>лишняя «n»</h3>
+    </div>
+    <div class="anim-box rv d2" id="bufBox">
+      <div class="clash" id="clash" data-s="0">
+        <div class="cl-row">
+          <span class="cl cl-a">üstü</span>
+          <span class="cl-n">n</span>
+          <span class="cl cl-b">de</span>
+          <span class="cl-x">✕</span>
+          <span class="cl-ok">✓</span>
+        </div>
+      </div>
+      <div class="anim-cap" id="bufCap"></div>
+      <div class="steps" id="bufSteps"></div>
+      <div class="center"><button class="replay" id="bufReplay">↻ Показать ещё раз</button></div>
+    </div>
+    <div class="card flat rv d3" style="margin-top:16px">
+      <p style="margin:0;font-size:15px;color:var(--ink-2);line-height:1.55">Это правило работает всегда: <span class="tr">içinde</span>, <span class="tr">altında</span>, <span class="tr">yanında</span>, <span class="tr">arkasında</span>. Запомните один раз — и вопрос закрыт.</p>
     </div>
   </div>
 </section>
@@ -554,11 +742,17 @@ footer a:hover{text-decoration:underline}
         <line x1="306" y1="180" x2="372" y2="180" stroke="#D8C2A0" stroke-width="2"/>
         <text x="339" y="203" font-size="11" font-weight="700" text-anchor="middle" fill="#A98F68" font-family="Manrope,sans-serif">kutu</text>
         <text x="138" y="133" font-size="11" font-weight="700" text-anchor="middle" fill="#9A7C55" font-family="Manrope,sans-serif">masa</text>
+        <!-- подсветка объекта-ориентира -->
+        <rect id="hlMasa" class="hl-obj" x="98" y="122" width="188" height="96" rx="12" fill="none" stroke="#FB5B5B" stroke-width="2" stroke-dasharray="7 5"/>
+        <rect id="hlKutu" class="hl-obj" x="299" y="159" width="80" height="59" rx="12" fill="none" stroke="#FB5B5B" stroke-width="2" stroke-dasharray="7 5"/>
         <!-- мяч -->
         <g id="ball" style="transition:transform .55s cubic-bezier(.3,1.3,.4,1)">
-          <circle r="15" fill="#FB5B5B"/>
-          <circle r="15" fill="none" stroke="#E64A4A" stroke-width="2"/>
-          <path d="M-9 -5 q9 6 18 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".85"/>
+          <g id="ballIn">
+            <ellipse cx="0" cy="19" rx="13" ry="3.5" fill="#000" opacity=".08"/>
+            <circle r="15" fill="#FB5B5B"/>
+            <circle r="15" fill="none" stroke="#E64A4A" stroke-width="2"/>
+            <path d="M-9 -5 q9 6 18 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".85"/>
+          </g>
         </g>
       </svg>
 
@@ -608,14 +802,33 @@ footer a:hover{text-decoration:underline}
         <div class="tag" style="margin-bottom:12px">[ шаг а · родительный на первом слове ]</div>
         <p style="font-size:14.5px;color:var(--ink-2);margin-bottom:14px;line-height:1.5">Аффикс выбирается по последней гласной. Нажмите на слово:</p>
         <div class="harm" id="harmPills"></div>
-        <div class="harm-out">
-          <div class="stack" id="harmStack"></div>
-          <div class="tiny" id="harmNote"></div>
+        <div class="vh" id="vh">
+          <div class="vh-word" id="vhWord"></div>
+          <div class="vh-grid" id="vhGrid">
+            <div class="vh-cell"><b>a · ı</b><span>-ın</span></div>
+            <div class="vh-cell"><b>e · i</b><span>-in</span></div>
+            <div class="vh-cell"><b>o · u</b><span>-un</span></div>
+            <div class="vh-cell"><b>ö · ü</b><span>-ün</span></div>
+          </div>
+          <div class="vh-fly" id="vhFly"></div>
+          <div class="vh-res" id="vhRes"></div>
         </div>
       </div>
 
       <div class="inner-card">
         <div class="tag" style="margin-bottom:12px">[ шаг б · притяжательный на втором ]</div>
+        <div class="snap" id="snap" style="margin-bottom:18px">
+          <div class="sn-stage">
+            <span class="sn-b" id="snA"><i class="sn-core" id="snACore">kedi</i><i class="sn-aff gen" id="snAAff">nin</i></span>
+            <span class="sn-b" id="snB"><i class="sn-core" id="snBCore">oyuncak</i><i class="sn-aff pos" id="snBAff">ı</i></span>
+          </div>
+          <svg class="sn-brace" id="snBrace" viewBox="0 0 340 30" aria-hidden="true">
+            <path d="M28 4 C28 24 120 24 170 24 C220 24 312 24 312 4" fill="none" stroke="#6E8C34" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <div class="sn-tag" id="snTag">изафет</div>
+          <div class="anim-cap" id="snCap"></div>
+          <div class="steps" id="snSteps"></div>
+        </div>
         <div class="tbl-scroll">
           <table>
             <thead><tr><th>Турецкий</th><th>Русский</th></tr></thead>
@@ -646,7 +859,27 @@ footer a:hover{text-decoration:underline}
 
     <div class="rv d1" style="margin-top:24px">
       <div class="tabs" id="caseTabs"></div>
-      <div class="dir" id="caseDir"></div>
+      <div class="scene" id="scene">
+        <svg viewBox="0 0 320 122" role="img" aria-label="Сцена: движение относительно дома">
+          <line x1="12" y1="106" x2="308" y2="106" stroke="#DEDED8" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 10"/>
+          <g id="scHouse">
+            <path d="M120 56 L160 26 L200 56 Z" fill="#B4CE7C"/>
+            <rect x="130" y="54" width="60" height="52" rx="8" fill="#F0F5E3" stroke="#B4CE7C" stroke-width="2.5"/>
+            <rect x="150" y="78" width="20" height="28" rx="3" fill="#fff" stroke="#B4CE7C" stroke-width="2"/>
+          </g>
+          <g id="scBook">
+            <rect x="118" y="40" width="84" height="66" rx="7" fill="#FFECEC" stroke="#FB5B5B" stroke-width="2.5"/>
+            <line x1="132" y1="56" x2="188" y2="56" stroke="#FFB9B9" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="132" y1="68" x2="188" y2="68" stroke="#FFB9B9" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="132" y1="80" x2="170" y2="80" stroke="#FFB9B9" stroke-width="3.5" stroke-linecap="round"/>
+            <rect id="scSweep" x="126" y="48" width="68" height="9" rx="4" fill="#FB5B5B" opacity="0"/>
+          </g>
+          <g id="scDot">
+            <circle id="scRing" r="8" fill="none" stroke="#FB5B5B" stroke-width="2.5"/>
+            <circle id="scDotC" r="8" fill="#FB5B5B"/>
+          </g>
+        </svg>
+      </div>
       <div id="casePanels"></div>
     </div>
   </div>
@@ -846,19 +1079,66 @@ function say(text,btn){
   }catch(e){}
 }
 
-/* ---------- HERO MORPH ---------- */
-var heroSeq=[
-  {t:'masa',c:'root'},{t:'+',c:'eq'},{t:'nın',c:'aff'},{t:'+',c:'eq'},
-  {t:'üst',c:'root'},{t:'+',c:'eq'},{t:'ü',c:'aff'},{t:'+',c:'eq'},{t:'nde',c:'aff'},
-  {t:'=',c:'eq'},{t:'на столе',c:'res'}
+/* ---------- ХЕЛПЕРЫ АНИМАЦИЙ ---------- */
+// Играем только когда блок на экране: не жжём батарею и не проматываем анимацию в пустоту.
+var ioAlive=false;
+function onView(el,enter,leave){
+  if(!('IntersectionObserver' in window)){ enter(); return null; }
+  var o=new IntersectionObserver(function(es){
+    ioAlive=true;
+    // берём только последнюю запись: пачка может прийти в порядке [видно, не видно]
+    // и forEach по всем оставил бы блок в состоянии «остановлено», хотя он на экране
+    var e=es[es.length-1];
+    e.isIntersecting?enter():(leave&&leave());
+  },{threshold:.2});
+  o.observe(el); return o;
+}
+// Каждой анимации — свой набор таймеров, чтобы повтор не наслаивался на предыдущий проигрыш.
+function Timers(){
+  var ids=[];
+  return {at:function(ms,fn){ids.push(setTimeout(fn,ms))},clear:function(){ids.forEach(clearTimeout);ids=[]}};
+}
+// Подпись меняем через перезапуск анимации, а не через класс-переключатель:
+// прерванный класс мог залипнуть на opacity:0 и оставить текст невидимым.
+function say(el,html){
+  el.style.animation='none'; void el.offsetWidth;
+  el.innerHTML='<span>'+html+'</span>';
+  el.style.animation='capIn .34s ease forwards';
+}
+function dots(host,n){
+  host.innerHTML=''; for(var i=0;i<n;i++) host.appendChild(document.createElement('i'));
+  return function(k){ Array.prototype.forEach.call(host.children,function(d,j){d.classList.toggle('on',j===k)}); };
+}
+
+/* ---------- HERO: бесконечная сборка слова ---------- */
+// p: [текст, класс, 1 = «новая морфема», падает сверху]
+var hlStages=[
+  {c:'Два обычных существительных: «стол» и «верх»', p:[['masa','root'],['üst','root']]},
+  {c:'Шаг 1 — первое слово уходит в родительный', p:[['masa','root'],['+','op'],['nın','aff',1]]},
+  {c:'masanın — «сто́ла»', p:[['masanın','res',1]]},
+  {c:'Шаг 2 — послелог берёт притяжательный', p:[['üst','root'],['+','op'],['ü','aff',1]]},
+  {c:'Шаг 3 — буфер -n- и падеж -de', p:[['üstü','res'],['+','op'],['n','aff',1],['+','op'],['de','aff',1]]},
+  {c:'Готово — «на столе»', p:[['masanın','res',1],['üstünde','res',1]]}
 ];
-var hm=document.getElementById('heroMorph');
-heroSeq.forEach(function(s,i){
-  var el=document.createElement('span');
-  el.className='chip '+s.c; el.textContent=s.t;
-  el.style.animationDelay=(0.15+i*0.09)+'s';
-  hm.appendChild(el);
-});
+var hlRow=document.getElementById('hlRow'),hlCap=document.getElementById('hlCap'),hlI=0,hlT=null;
+function hlDraw(){
+  var st=hlStages[hlI];
+  hlRow.innerHTML='';
+  st.p.forEach(function(c,j){
+    var el=document.createElement('span');
+    el.className='hl '+c[1]+' '+(c[2]?'enter':'settle');
+    if(hlI===hlStages.length-1) el.className+=' glow';
+    el.textContent=c[0];
+    el.style.animationDelay=(j*0.06)+'s';
+    hlRow.appendChild(el);
+  });
+  say(hlCap,st.c);
+  hlI=(hlI+1)%hlStages.length;
+}
+function hlPlay(){ if(hlT) return; hlDraw(); hlT=setInterval(hlDraw,2300); }
+function hlStop(){ clearInterval(hlT); hlT=null; }
+hlDraw();
+onView(document.getElementById('heroLoop'),hlPlay,hlStop);
 
 /* ---------- CONSTRUCTOR ---------- */
 var steps=[
@@ -919,20 +1199,27 @@ consIO.observe(document.querySelector('.cons'));
 
 /* ---------- ROOM MAP ---------- */
 var room=[
-  {k:'üstünde', tr:'masanın üstünde', ru:'на столе', gl:'«сто́ла верх-его-в»', x:192,y:126},
-  {k:'altında', tr:'masanın altında', ru:'под столом', gl:'«сто́ла низ-его-в»', x:192,y:184},
-  {k:'önünde', tr:'masanın önünde', ru:'перед столом', gl:'«сто́ла перёд-его-в»', x:192,y:232},
-  {k:'arkasında',tr:'masanın arkasında',ru:'за столом', gl:'«сто́ла зад-его-в»', x:250,y:120},
-  {k:'yanında', tr:'masanın yanında', ru:'рядом со столом', gl:'«сто́ла бок-его-в»', x:72,y:196},
-  {k:'içinde', tr:'kutunun içinde', ru:'внутри коробки', gl:'«коробки нутро-его-в»', x:339,y:194},
-  {k:'arasında',tr:'masa ile kutu arasında',ru:'между столом и коробкой',gl:'«стол с коробка промежуток-в»',x:292,y:200}
+  {k:'üstünde', tr:'masanın üstünde', ru:'на столе', gl:'«сто́ла верх-его-в»', x:192,y:126,o:'m'},
+  {k:'altında', tr:'masanın altında', ru:'под столом', gl:'«сто́ла низ-его-в»', x:192,y:184,o:'m'},
+  {k:'önünde', tr:'masanın önünde', ru:'перед столом', gl:'«сто́ла перёд-его-в»', x:192,y:232,o:'m'},
+  {k:'arkasında',tr:'masanın arkasında',ru:'за столом', gl:'«сто́ла зад-его-в»', x:250,y:120,o:'m'},
+  {k:'yanında', tr:'masanın yanında', ru:'рядом со столом', gl:'«сто́ла бок-его-в»', x:72,y:196,o:'m'},
+  {k:'içinde', tr:'kutunun içinde', ru:'внутри коробки', gl:'«коробки нутро-его-в»', x:339,y:194,o:'k'},
+  {k:'arasında',tr:'masa ile kutu arasında',ru:'между столом и коробкой',gl:'«стол с коробка промежуток-в»',x:292,y:200,o:'mk'}
 ];
-var ball=document.getElementById('ball'),
+var ball=document.getElementById('ball'),ballIn=document.getElementById('ballIn'),
+    hlMasa=document.getElementById('hlMasa'),hlKutu=document.getElementById('hlKutu'),
     rp=document.getElementById('roomPills'),
     rTr=document.getElementById('roomTr'),rRu=document.getElementById('roomRu'),rGl=document.getElementById('roomGl');
 function setRoom(i){
   var d=room[i];
   ball.setAttribute('transform','translate('+d.x+','+d.y+')');
+  // приземление: сплющивание в конце перелёта
+  ballIn.classList.remove('hop'); void ballIn.getBoundingClientRect();
+  setTimeout(function(){ballIn.classList.add('hop')},430);
+  // подсветка ориентира, относительно которого считается положение
+  hlMasa.classList.toggle('on',d.o.indexOf('m')>-1);
+  hlKutu.classList.toggle('on',d.o.indexOf('k')>-1);
   rTr.textContent=d.tr; rRu.textContent=d.ru; rGl.textContent='дословно: '+d.gl;
   Array.prototype.forEach.call(rp.children,function(b,j){b.classList.toggle('on',j===i)});
 }
@@ -982,25 +1269,60 @@ document.getElementById('showAll').onclick=function(){
   document.getElementById('showAllTxt').textContent=open?'Свернуть':'Показать всё';
 };
 
-/* ---------- HARMONY ---------- */
+/* ---------- ГАРМОНИЯ: матрица с летящей гласной ---------- */
+// g — индекс ячейки матрицы: 0=a,ı  1=e,i  2=o,u  3=ö,ü
 var harm=[
-  {w:'masa',v:'a',aff:'nın',res:'masanın',ru:'сто́ла',note:'Последняя гласная <b>a</b> → группа -ın. Слово кончается на гласную, поэтому добавляется -n-.'},
-  {w:'ev',v:'e',aff:'in',res:'evin',ru:'до́ма',note:'Последняя гласная <b>e</b> → -in. Слово кончается на согласную, прокладка не нужна.'},
-  {w:'okul',v:'u',aff:'un',res:'okulun',ru:'шко́лы',note:'Последняя гласная <b>u</b> → -un.'},
-  {w:'göz',v:'ö',aff:'ün',res:'gözün',ru:'гла́за',note:'Последняя гласная <b>ö</b> → -ün.'},
-  {w:'kedi',v:'i',aff:'nin',res:'kedinin',ru:'ко́шки',note:'Последняя гласная <b>i</b> → -in, плюс -n- после гласной.'},
-  {w:'orman',v:'a',aff:'ın',res:'ormanın',ru:'ле́са',note:'Последняя гласная <b>a</b> → -ın.'},
-  {w:'köy',v:'ö',aff:'ün',res:'köyün',ru:'дере́вни',note:'Последняя гласная <b>ö</b> → -ün.'},
-  {w:'araba',v:'a',aff:'nın',res:'arabanın',ru:'маши́ны',note:'Последняя гласная <b>a</b> → -ın, плюс -n- после гласной.'}
+  {w:'masa', v:'a',g:0,aff:'nın',res:'masanın', ru:'сто́ла',   buf:1},
+  {w:'ev',   v:'e',g:1,aff:'in', res:'evin',    ru:'до́ма',    buf:0},
+  {w:'okul', v:'u',g:2,aff:'un', res:'okulun',  ru:'шко́лы',   buf:0},
+  {w:'göz',  v:'ö',g:3,aff:'ün', res:'gözün',   ru:'гла́за',   buf:0},
+  {w:'kedi', v:'i',g:1,aff:'nin',res:'kedinin', ru:'ко́шки',   buf:1},
+  {w:'orman',v:'a',g:0,aff:'ın', res:'ormanın', ru:'ле́са',    buf:0},
+  {w:'köy',  v:'ö',g:3,aff:'ün', res:'köyün',   ru:'дере́вни', buf:0},
+  {w:'araba',v:'a',g:0,aff:'nın',res:'arabanın',ru:'маши́ны',  buf:1}
 ];
-var hp=document.getElementById('harmPills'),hs=document.getElementById('harmStack'),hn=document.getElementById('harmNote');
+var hp=document.getElementById('harmPills'),vh=document.getElementById('vh'),
+    vhWord=document.getElementById('vhWord'),vhFly=document.getElementById('vhFly'),
+    vhRes=document.getElementById('vhRes'),vhCells=document.getElementById('vhGrid').children;
+var hT=Timers();
 function setHarm(i){
+  hT.clear();
   var d=harm[i];
-  var idx=d.w.lastIndexOf(d.v);
-  var marked=idx>=0 ? d.w.slice(0,idx)+'<span class="vowel">'+d.v+'</span>'+d.w.slice(idx+1) : d.w;
-  hs.innerHTML='<span class="mo r">'+marked+'</span><span class="mo plus">+</span><span class="mo g">'+d.aff+'</span><span class="mo plus">=</span><span class="mo l">'+d.res+'</span>';
-  hn.innerHTML=d.note+' &nbsp;·&nbsp; «'+d.ru+'»';
   Array.prototype.forEach.call(hp.children,function(b,j){b.classList.toggle('on',j===i)});
+  Array.prototype.forEach.call(vhCells,function(c){c.classList.remove('on')});
+  vhRes.classList.remove('show');
+  vhFly.style.transition='none'; vhFly.style.opacity='0';
+
+  // 1. показываем слово, последняя гласная пульсирует
+  var k=d.w.lastIndexOf(d.v);
+  vhWord.innerHTML=d.w.slice(0,k)+'<span class="vh-v beat">'+d.v+'</span>'+d.w.slice(k+1);
+
+  // 2. гласная отрывается и летит в свою ячейку матрицы
+  hT.at(620,function(){
+    var vEl=vhWord.querySelector('.vh-v'); if(!vEl) return;
+    var host=vh.getBoundingClientRect(), from=vEl.getBoundingClientRect(), to=vhCells[d.g].getBoundingClientRect();
+    vhFly.textContent=d.v;
+    vhFly.style.transition='none';
+    vhFly.style.left=(from.left-host.left)+'px';
+    vhFly.style.top=(from.top-host.top)+'px';
+    vhFly.style.transform='none';
+    vhFly.style.opacity='1';
+    void vhFly.offsetWidth;
+    vhFly.style.transition='transform .6s cubic-bezier(.3,1.1,.35,1),opacity .25s .45s';
+    vhFly.style.transform='translate('+((to.left+to.width/2-host.left)-(from.left-host.left)-from.width/2)+'px,'
+      +((to.top+22-host.top)-(from.top-host.top))+'px) scale(1.25)';
+    vhFly.style.opacity='0';
+  });
+
+  // 3. ячейка загорается
+  hT.at(1120,function(){ vhCells[d.g].classList.add('on'); });
+
+  // 4. собранный результат
+  hT.at(1480,function(){
+    vhRes.innerHTML='<div class="big">'+d.w+' + '+d.aff+' = '+d.res+'</div>'+
+      '<div class="sm">«'+d.ru+'»'+(d.buf?' · слово кончается на гласную, поэтому перед аффиксом встаёт <b>-n-</b>':'')+'</div>';
+    vhRes.classList.add('show');
+  });
 }
 harm.forEach(function(d,i){
   var b=document.createElement('button'); b.className='pill'; b.textContent=d.w;
@@ -1016,10 +1338,10 @@ var cases=[
    ex:[['Okulun kapısına doğru yürüdük.','Мы пошли в сторону двери школы.'],['Şehrin dışına çıkalım.','Давай выйдем за город.']]},
   {name:'откуда?',full:'Исходный падеж',aff:'-den / -dan',dir:'from',
    ex:[['Ormanın içinden geçtik.','Мы прошли через лес.'],['Köyün dışından geldik.','Мы пришли из-за пределов деревни.']]},
-  {name:'что?',full:'Винительный падеж',aff:'-ı / -i / -u / -ü',dir:'none',
+  {name:'что?',full:'Винительный падеж',aff:'-ı / -i / -u / -ü',dir:'what',
    ex:[['Kitabın içeriğini okudum.','Я прочитал содержание книги.'],['İşin durumunu anlat.','Расскажи о состоянии работы.']]}
 ];
-var ct=document.getElementById('caseTabs'),cp=document.getElementById('casePanels'),cd=document.getElementById('caseDir');
+var ct=document.getElementById('caseTabs'),cp=document.getElementById('casePanels'),scene=document.getElementById('scene');
 cases.forEach(function(c,i){
   var b=document.createElement('button'); b.className='tab'+(i===0?' on':'');
   b.innerHTML=c.name+' <span style="opacity:.62;font-weight:600">'+c.aff+'</span>';
@@ -1038,11 +1360,8 @@ cases.forEach(function(c,i){
 function setCase(i){
   Array.prototype.forEach.call(ct.children,function(b,j){b.classList.toggle('on',j===i)});
   Array.prototype.forEach.call(cp.children,function(b,j){b.classList.toggle('on',j===i)});
-  var d=cases[i].dir;
-  if(d==='in')        cd.innerHTML='<span class="dir-house" style="width:66px;height:66px;font-size:24px">🏠</span><span class="dir-dot" style="position:relative;left:-40px;top:14px"></span>';
-  else if(d==='to')   cd.innerHTML='<span class="dir-dot"></span><span class="dir-arw"></span><span class="dir-house">🏠</span>';
-  else if(d==='from') cd.innerHTML='<span class="dir-house">🏠</span><span class="dir-arw"></span><span class="dir-dot"></span>';
-  else                cd.innerHTML='<span class="dir-house" style="background:var(--coral-soft);border-color:var(--coral)">📖</span>';
+  // сцена: точка стоит в доме / едет в дом / выезжает из дома / «прочитывает» объект целиком
+  scene.className='scene sc-'+cases[i].dir;
   // подтягиваем активную вкладку в видимую часть горизонтальной ленты
   var t=ct.children[i];
   ct.scrollTo({left:Math.max(0,t.offsetLeft-(ct.clientWidth-t.offsetWidth)/2),behavior:'smooth'});
@@ -1142,6 +1461,149 @@ fcs.forEach(function(c){
   d.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
   cw.appendChild(d);
 });
+
+/* ---------- ПЕРЕВОРОТ: рисующиеся стрелки RU → TR ---------- */
+var swT=Timers(), swSet=dots(document.getElementById('swSteps'),4),
+    swCap=document.getElementById('swCap'),
+    swEls=['swRu1','swRu2','swP1','swH1','swP2','swH2','swTr1','swTr2'].reduce(function(a,id){a[id]=document.getElementById(id);return a},{});
+var swCaps=[
+  'В русском помощник стоит <b>перед</b> словом: на столе',
+  'Само слово переезжает в начало: <b>masa</b>',
+  'А помощник уходит в конец и обрастает хвостами: <b>üstünde</b>',
+  'Отсюда и название: не предлог, а <b>послелог</b>'
+];
+function swSay(k){ say(swCap,swCaps[k]); swSet(k); }
+function swReset(){
+  swT.clear();
+  for(var k in swEls) swEls[k].classList.remove('on','pop');
+}
+var swBusy=false;
+function swPlay(){
+  swReset(); swBusy=true;
+  swT.at(6200,function(){swBusy=false});
+  swT.at(60,  function(){ swEls.swRu1.classList.add('on'); });
+  swT.at(240, function(){ swEls.swRu2.classList.add('on'); swSay(0); });
+  swT.at(1500,function(){ swEls.swP1.classList.add('on'); swEls.swH1.classList.add('on'); });
+  swT.at(2200,function(){ swEls.swTr1.classList.add('on','pop'); swSay(1); });
+  swT.at(3500,function(){ swEls.swP2.classList.add('on'); swEls.swH2.classList.add('on'); });
+  swT.at(4300,function(){ swEls.swTr2.classList.add('on','pop'); swSay(2); });
+  swT.at(5900,function(){ swSay(3); });
+}
+document.getElementById('swReplay').onclick=swPlay;
+swSay(0);
+onView(document.getElementById('swapBox'),function(){ if(!swBusy && !swEls.swTr2.classList.contains('on')) swPlay(); });
+
+/* ---------- БУФЕР -n-: столкновение и вставка ---------- */
+var clash=document.getElementById('clash'),bufCap=document.getElementById('bufCap'),
+    bufSet=dots(document.getElementById('bufSteps'),5),bufT=Timers(),bufOn=false;
+var bufSeq=[
+  [1100,'<b>üstü</b> — «его верх». <b>de</b> — падежное окончание «в».'],
+  [900, 'Ставим их вплотную друг к другу…'],
+  [1500,'<b>üstüde</b> — так по-турецки не говорят. Стык не звучит.'],
+  [1300,'Между ними обязательно встаёт буфер <b>-n-</b>'],
+  [2400,'<b>üstünde</b> — «на его верхе». Вот и вся лишняя «n».']
+];
+function bufStep(k){ clash.setAttribute('data-s',k); bufSet(k); say(bufCap,bufSeq[k][1]); }
+function bufPlay(){
+  if(bufOn) return;                                        // уже крутится — не рестартуем
+  bufOn=true; bufRun();
+}
+function bufRun(){
+  bufT.clear();
+  var t=0;
+  bufSeq.forEach(function(st,k){ bufT.at(t,function(){bufStep(k)}); t+=st[0]; });
+  bufT.at(t,function(){ if(bufOn) bufRun(); });            // зациклено, пока блок на экране
+}
+function bufStop(){ bufOn=false; bufT.clear(); }
+bufStep(0);
+onView(document.getElementById('bufBox'),bufPlay,bufStop);
+document.getElementById('bufReplay').onclick=function(){bufStop();bufPlay()};
+
+/* ---------- ИЗАФЕТ: сцепка двух слов ---------- */
+var snPairs=[
+  {a:'kedi',aAff:'nin',b:'oyuncak',bSoft:'oyuncağ',bAff:'ı',ru:'игрушка кошки',
+   note:'На стыке <b>k</b> смягчается в <b>ğ</b>: oyuncak → oyuncağ<b>ı</b>'},
+  {a:'araba',aAff:'nın',b:'anahtar',bAff:'ı',ru:'ключ от машины',note:'Согласная на конце твёрдая — ничего не меняется'},
+  {a:'ev',aAff:'in',b:'kapı',bAff:'sı',ru:'дверь дома',
+   note:'Слово кончается на гласную, поэтому притяжательный берёт прокладку <b>-s-</b>'}
+];
+var snA=document.getElementById('snA'),snB=document.getElementById('snB'),
+    snACore=document.getElementById('snACore'),snBCore=document.getElementById('snBCore'),
+    snAAff=document.getElementById('snAAff'),snBAff=document.getElementById('snBAff'),
+    snBrace=document.getElementById('snBrace'),snTag=document.getElementById('snTag'),
+    snCap=document.getElementById('snCap'),snSet=dots(document.getElementById('snSteps'),4),
+    snT=Timers(),snI=0,snOn=false;
+function snSay(t){ say(snCap,t); }
+function snPlay(){
+  if(snOn) return;                                         // уже крутится — не рестартуем
+  snOn=true; snRun();
+}
+function snRun(){
+  snT.clear();
+  var d=snPairs[snI];
+  // 0 — два голых слова
+  snAAff.classList.remove('grow'); snBAff.classList.remove('grow');
+  snA.classList.remove('linked');  snB.classList.remove('linked');
+  snBrace.classList.remove('on');  snTag.classList.remove('on');
+  snACore.textContent=d.a; snBCore.textContent=d.b;
+  snAAff.textContent=d.aAff; snBAff.textContent=d.bAff;
+  snSet(0); snSay('Два обычных слова: <b>'+d.a+'</b> и <b>'+d.b+'</b>');
+  // 1 — родительный на первом
+  snT.at(1500,function(){
+    snAAff.classList.add('grow'); snSet(1);
+    snSay('Первое уходит в родительный: <b>'+d.a+d.aAff+'</b>');
+  });
+  // 2 — притяжательный на втором (+ смягчение согласной, если есть)
+  snT.at(3200,function(){
+    if(d.bSoft) snBCore.innerHTML=d.bSoft.slice(0,-1)+'<span class="soft">'+d.bSoft.slice(-1)+'</span>';
+    snBAff.classList.add('grow'); snSet(2);
+    snSay('Второе берёт притяжательный. '+d.note);
+  });
+  // 3 — сцепка: рисуется скоба, блоки подсвечиваются
+  snT.at(5200,function(){
+    snA.classList.add('linked'); snB.classList.add('linked');
+    snBrace.classList.add('on'); snTag.classList.add('on'); snSet(3);
+    snSay('Связка собрана — «'+d.ru+'»');
+  });
+  snT.at(7800,function(){ if(snOn){ snI=(snI+1)%snPairs.length; snRun(); } });
+}
+function snStop(){ snOn=false; snT.clear(); }
+snSay('Два обычных слова: <b>kedi</b> и <b>oyuncak</b>'); snSet(0);
+onView(document.getElementById('snap'),snPlay,snStop);
+
+/* ---------- СЧЁТЧИКИ В ПЛАШКЕ ---------- */
+var counters=[];
+Array.prototype.forEach.call(document.querySelectorAll('.stat b'),function(el){
+  var target=parseInt(el.textContent,10);
+  if(isNaN(target)) return;
+  counters.push([el,target]);
+  el.textContent='0';
+  var started=false;
+  onView(el,function(){
+    if(started) return; started=true;
+    var t0=null, dur=1400;
+    function tick(ts){
+      if(t0===null) t0=ts;
+      var k=Math.min(1,(ts-t0)/dur), e=1-Math.pow(1-k,3);   // easeOutCubic
+      el.textContent=Math.round(target*e);
+      if(k<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+});
+
+
+/* ---------- ПОДСТРАХОВКА ----------
+   Если IntersectionObserver почему-то не отработал (страница открыта в фоновой
+   вкладке, нестандартный вебвью, отключённое API) — показываем весь контент
+   и запускаем петли вручную. Страница не должна остаться пустой ни при каких условиях. */
+setTimeout(function(){
+  if(ioAlive) return;
+  document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});
+  hlPlay(); bufPlay(); snPlay(); swPlay();
+  // иначе цифры в плашке так и остались бы нулями
+  counters.forEach(function(c){ c[0].textContent=c[1]; });
+},2000);
 
 })();
 </script>
